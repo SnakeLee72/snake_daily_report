@@ -1,0 +1,109 @@
+{
+  "analysis_source": "copilot",
+  "punchline": "AI基礎設施、AI Agent與半導體供應鏈持續主導市場，資金同步回流科技股與台股AI族群，但升息預期與美元強勢仍壓抑風險資產表現。",
+  "market_sentiment": {
+    "tech_momentum": {
+      "status": "持續升溫",
+      "desc": "AI Agent、邊緣AI、實體AI、AI資料中心與雲端服務同步推進，科技投資主軸仍聚焦AI基礎建設與應用落地。",
+      "trend": "up"
+    },
+    "capital_flow": {
+      "status": "回流科技",
+      "desc": "外資轉為買超342.86億元，三大法人買超528.81億元，美股科技股與半導體股同步反彈。",
+      "trend": "up"
+    },
+    "supply_chain": {
+      "status": "需求擴張",
+      "desc": "AI伺服器、CoWoS、矽光子、PCB載板及高頻寬記憶體需求持續增強。",
+      "trend": "up"
+    },
+    "risk_level": {
+      "status": "仍偏高",
+      "desc": "全球央行偏鷹派、美元指數逼近20個月新高，美債殖利率接近5%，加密貨幣與黃金承壓。",
+      "trend": "up"
+    }
+  },
+  "the_big_three": [
+    {
+      "rank": 1,
+      "category": "AI",
+      "topic": "AI Agent",
+      "headline": "AWS re:Invent 2026：雲端桌面成為 AI Agent 管理與治理核心",
+      "why_it_matters": "AI Agent從實驗走向企業治理核心，顯示企業級AI已進入大規模部署與管理階段。",
+      "key_metric": "",
+      "url": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/"
+    },
+    {
+      "rank": 2,
+      "category": "AI",
+      "topic": "AI資料中心",
+      "headline": "AI資料中心建設熱潮持續，既有機房價值因供給受限而攀升",
+      "why_it_matters": "AI算力需求仍強，但資料中心供給受限制，既有資產價值提升，將持續影響全球AI基礎設施投資。",
+      "key_metric": "",
+      "url": "https://www.businessinsider.com/ai-data-center-backlash-boosts-nvidia-gpu-prices-existing-sites-2026-11"
+    },
+    {
+      "rank": 3,
+      "category": "台灣股市",
+      "topic": "三大法人買賣超",
+      "headline": "三大法人同步買超台股528.81億元，外資終結連10賣轉為大幅回補",
+      "why_it_matters": "外資結束連續10日賣超並大幅回補台股，代表市場風險偏好與AI族群信心回溫。",
+      "key_metric": "342.86億元",
+      "url": "https://www.cna.com.tw/news/afe/202611300138.aspx"
+    }
+  ],
+  "sector_bottom_lines": {
+    "AI": "AI Agent治理、AI推論優化、邊緣AI與實體AI同步加速落地，企業級應用持續擴張。",
+    "New technology": "人形機器人、矽光子CPO、量子運算與XR設備持續推進商業化與產業投資。",
+    "投資市場": "美元、美債殖利率與升息預期維持高檔，黃金、原油與加密貨幣承受壓力。",
+    "台灣股市": "外資回補帶動台股大漲，AI伺服器、半導體與供應鏈成反彈主軸。",
+    "美國股市": "AI需求持續支撐美股科技股、半導體股與雲端服務商基本面成長。"
+  },
+  "impact_chain": [
+    {
+      "trigger": "AWS將AI Agent深度整合至WorkSpaces",
+      "impacted_area": "企業AI軟體與生產力平台",
+      "key_beneficiaries": "AWS"
+    },
+    {
+      "trigger": "AI資料中心供給受限但需求維持強勁",
+      "impacted_area": "AI基礎設施與資料中心",
+      "key_beneficiaries": ""
+    },
+    {
+      "trigger": "台灣AI伺服器供應鏈擴產",
+      "impacted_area": "伺服器、散熱、電源與網通供應鏈",
+      "key_beneficiaries": "鴻海、廣達、緯創、緯穎"
+    },
+    {
+      "trigger": "NVIDIA擴產CPO光引擎並推進矽光子交換機",
+      "impacted_area": "光通訊與高速互連",
+      "key_beneficiaries": "NVIDIA"
+    },
+    {
+      "trigger": "Google Cloud高速成長",
+      "impacted_area": "雲端運算與企業AI服務",
+      "key_beneficiaries": "Google Cloud、AWS、Microsoft Azure"
+    }
+  ],
+  "tomorrow_watchlist": [
+    "Marvell Technology財報",
+    "Okta財報",
+    "NetApp財報",
+    "Salesforce財報"
+  ],
+  "market_noise": [
+    {
+      "title": "美元指數逼近20個月新高，AI熱潮與升息預期推動資金回流美元資產",
+      "category": "投資市場",
+      "source": "The Jakarta Post（引述 Reuters 報導）",
+      "url": "https://www.thejakartapost.com/business/2026/11/30/dollar-hovers-near-20-month-high"
+    },
+    {
+      "title": "上市櫃公司前三季營收、獲利雙創近十年同期新高，AI相關產業成主要成長動能",
+      "category": "台灣股市",
+      "source": "工商時報（引述 金融監督管理委員會 資料）",
+      "url": "https://www.ctee.com.tw/news/20261124701896-430201"
+    }
+  ]
+}
