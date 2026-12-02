@@ -1,0 +1,91 @@
+{
+  "analysis_source": "copilot",
+  "punchline": "AI基礎設施、Agent化與先進運算平台同步加速落地，資金回流科技供應鏈但地緣政治風險升溫。",
+  "market_sentiment": {
+    "tech_momentum": {
+      "status": "強勢成長",
+      "desc": "生成式AI模型、AI Agent、多模態AI、AI資料中心與雲端基礎設施持續擴張，企業導入與商業化進程加速。",
+      "trend": "up"
+    },
+    "capital_flow": {
+      "status": "資金回流",
+      "desc": "台股三大法人與外資轉為大幅買超，AI與半導體族群帶動市場反彈。",
+      "trend": "up"
+    },
+    "supply_chain": {
+      "status": "需求擴大",
+      "desc": "AI伺服器、PCB載板、先進製程、矽光子CPO與資料中心建設需求同步增強。",
+      "trend": "up"
+    },
+    "risk_level": {
+      "status": "風險升溫",
+      "desc": "荷莫茲海峽航運遇襲推升能源供應風險與市場不確定性。",
+      "trend": "up"
+    }
+  },
+  "the_big_three": [
+    {
+      "rank": 1,
+      "category": "AI",
+      "topic": "生成式AI模型",
+      "headline": "亞馬遜發表開放權重生成式AI模型「Ergo」，主打高速推理與企業級應用",
+      "why_it_matters": "大型生成式AI模型持續突破效能與企業應用能力，代表AI運算需求與產業競爭進入新階段。",
+      "key_metric": "1.1兆參數",
+      "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips/"
+    }
+  ],
+  "sector_bottom_lines": {
+    "AI": "AI Agent、生成式AI、多模態模型與企業級應用同步升級，產業重心轉向自主執行與大規模部署。",
+    "New technology": "量子運算、先進製程、矽光子CPO與數位孿生持續推進商業化與基礎設施升級。",
+    "投資市場": "市場關注通膨、利率與能源風險，但科技股與AI題材資金面出現回穩跡象。",
+    "台灣股市": "外資與三大法人回補帶動台股大漲，AI伺服器、PCB載板及半導體供應鏈維持強勢。",
+    "美國股市": "AI基礎設施、雲端與企業AI軟體持續擴張，大型科技與資安平台仍是市場焦點。"
+  },
+  "impact_chain": [
+    {
+      "trigger": "亞馬遜發布生成式AI模型 Ergo",
+      "impacted_area": "AI運算與企業生成式AI應用",
+      "key_beneficiaries": "Amazon"
+    },
+    {
+      "trigger": "Anthropic與OpenAI推動GW級AI資料中心建設",
+      "impacted_area": "AI資料中心與硬體供應鏈",
+      "key_beneficiaries": "Anthropic、OpenAI"
+    },
+    {
+      "trigger": "台積電公布2奈米至A14製程藍圖",
+      "impacted_area": "先進半導體製程與HPC晶片",
+      "key_beneficiaries": "TSMC"
+    },
+    {
+      "trigger": "AI伺服器訂單能見度延伸至2027年",
+      "impacted_area": "AI伺服器供應鏈",
+      "key_beneficiaries": "NVIDIA"
+    },
+    {
+      "trigger": "荷莫茲海峽航運遇襲升級",
+      "impacted_area": "能源市場與全球風險資產",
+      "key_beneficiaries": ""
+    }
+  ],
+  "tomorrow_watchlist": [
+    "Amazon Ergo後續企業應用與AWS生態布局",
+    "Anthropic與韓國2.4GW AI資料中心園區合作進展",
+    "AI伺服器供應鏈2027年上半年訂單與排程變化",
+    "XPENG IRON人形機器人與2027年量產規劃"
+  ],
+  "market_noise": [
+    {
+      "title": "Anthropic與OpenAI推動GW級AI資料中心建設，全球AI基礎設施投資規模持續擴大",
+      "category": "AI",
+      "source": "TeckNexus（Digital Infrastructure Insights November 2026）",
+      "url": "https://tecknexus.com/digital-infrastructure-insights-november-2026/"
+    },
+    {
+      "title": "AI高階需求引爆PCB材料與載板供應鏈，PCB材料設備族群單日大漲9.34%",
+      "category": "台灣股市",
+      "source": "CMoney研究報告",
+      "url": "https://cmnews.com.tw/article/cmoneyairesearcher-cad5ef3e-ec6f-11f1-a797-59679755c9d6"
+    }
+  ]
+}
