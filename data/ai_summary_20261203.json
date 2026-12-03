@@ -1,0 +1,98 @@
+{
+  "analysis_source": "copilot",
+  "punchline": "AI企業化落地、先進半導體擴產與資金回流科技股同步發酵，成為12月初市場主軸。",
+  "market_sentiment": {
+    "tech_momentum": {
+      "status": "持續升溫",
+      "desc": "企業AI、生成式AI模型、AI伺服器、數位孿生與先進半導體等消息密集推進，科技投資主軸未變。",
+      "trend": "up"
+    },
+    "capital_flow": {
+      "status": "資金回流",
+      "desc": "外資終止連10日賣超並買超342.87億元，三大法人同步買超528.81億元，美股科技股亦出現反彈。",
+      "trend": "up"
+    },
+    "supply_chain": {
+      "status": "擴產加速",
+      "desc": "AI伺服器、台積電先進製程、CoWoS、CPO與PCB載板需求同步帶動供應鏈擴產。",
+      "trend": "up"
+    },
+    "risk_level": {
+      "status": "偏高震盪",
+      "desc": "全球主要央行重回升息路徑，美元走強、美債殖利率逼近5%，加密貨幣與半導體產業波動仍大。",
+      "trend": "up"
+    }
+  },
+  "the_big_three": [
+    {
+      "rank": 1,
+      "category": "台灣股市",
+      "topic": "高股息與市值型ETF",
+      "headline": "高股息ETF績效大逆襲，4檔ETF今年報酬率超越0050",
+      "why_it_matters": "AI伺服器已成台灣科技產業核心成長引擎，牽動半導體、伺服器、封裝、載板與散熱供應鏈投資方向。",
+      "key_metric": "AI兆美元商機",
+      "url": "https://tw.news.yahoo.com/%E5%A4%A7%E9%80%86%E8%A5%B2-23%E6%AA%94%E9%AB%98%E8%82%A1%E6%81%AFetf%E6%9C%89-4%E6%AA%94-%E6%89%93%E6%95%970050-%E9%80%99%E6%AA%94%E6%BC%B2%E9%80%BE55-183500311.html"
+    },
+    {
+      "rank": 2,
+      "category": "AI",
+      "topic": "生成式AI模型",
+      "headline": "OpenAI GPT-6.2 Astra／Sol 同步登陸三大雲平台，企業級生成式 AI 模型競賽升溫",
+      "why_it_matters": "OpenAI新模型同步登陸三大雲平台，代表企業級AI競爭已進入雲端生態整合與商業化階段。",
+      "key_metric": "GPT-6.2 Astra／Sol同步登陸三大雲平台",
+      "url": "https://note.com/ai_kisoryoku/n/n60c8b62e9701?hl=en"
+    },
+    {
+      "rank": 3,
+      "category": "New technology",
+      "topic": "Wi-Fi 8與6G通訊",
+      "headline": "中國啟動8省市6G創新試點，Q/V頻段傳輸速率突破27Gbps並推進開源標準生態",
+      "why_it_matters": "主要央行重新轉向升息將影響全球資金成本、科技股估值與風險資產表現。",
+      "key_metric": "17家主要央行轉向升息",
+      "url": "https://news.qq.com/rain/a/20261123A0E6ZG00"
+    }
+  ],
+  "sector_bottom_lines": {
+    "AI": "企業AI應用、AI Agent治理與新一代生成式模型同步推進，AI開始大規模落地企業流程。",
+    "New technology": "人形機器人、數位孿生、固態電池與先進製程持續突破，產業化進程加速。",
+    "投資市場": "市場仍受升息、美元走強與高殖利率壓力影響，但科技資產出現反彈跡象。",
+    "台灣股市": "AI伺服器與半導體族群帶動台股反彈，外資回補權值股成為關鍵動能。",
+    "美國股市": "科技股反彈帶動主要指數收高，但AI晶片與半導體板塊波動仍大。"
+  },
+  "impact_chain": [
+    {
+      "trigger": "Microsoft強化Copilot企業功能並推動AI Agent治理",
+      "impacted_area": "企業AI軟體與辦公應用",
+      "key_beneficiaries": "Microsoft"
+    },
+    {
+      "trigger": "AI基礎建設需求升溫帶動供應鏈擴產",
+      "impacted_area": "AI伺服器與先進封裝供應鏈",
+      "key_beneficiaries": "台積電、鴻海、廣達、緯創"
+    },
+    {
+      "trigger": "台積電公布2奈米家族製程藍圖",
+      "impacted_area": "半導體製造與設備供應鏈",
+      "key_beneficiaries": "台積電"
+    },
+    {
+      "trigger": "AI資料中心升級至1.6T高速互連",
+      "impacted_area": "矽光子與CPO產業",
+      "key_beneficiaries": "Coherent、Lumentum"
+    }
+  ],
+  "tomorrow_watchlist": [
+    "全球市場持續觀察美國聯準會後續利率政策訊號",
+    "市場關注即將公布的美國就業數據",
+    "Salesforce財報與Agentforce商業化進展",
+    "外資是否延續買超並持續回補台積電等權值股"
+  ],
+  "market_noise": [
+    {
+      "title": "AI資料中心反對聲浪升高，既有運算設施與GPU資產價值反而攀升",
+      "category": "AI",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/ai-data-center-backlash-boosts-nvidia-gpu-prices-existing-sites-2026-11"
+    }
+  ]
+}
