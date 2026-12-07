@@ -1,0 +1,108 @@
+{
+  "analysis_source": "copilot",
+  "punchline": "AI基礎設施與代理式AI持續擴張，但市場資金因晶片管制、地緣政治與利率壓力轉向防禦，科技股與台股同步承壓。",
+  "market_sentiment": {
+    "tech_momentum": {
+      "status": "分化加劇",
+      "desc": "AI Agent、開源模型、邊緣AI與XR持續推進，但半導體與AI概念股波動明顯升高。",
+      "trend": "neutral"
+    },
+    "capital_flow": {
+      "status": "偏向保守",
+      "desc": "外資賣超107億元、三大法人合計賣超207.31億元，市場風險偏好下降。",
+      "trend": "down"
+    },
+    "supply_chain": {
+      "status": "短壓長多",
+      "desc": "AI伺服器供應鏈面臨出口管制與平台轉換壓力，但記憶體、先進封裝與AI基建需求仍支撐中長期展望。",
+      "trend": "neutral"
+    },
+    "risk_level": {
+      "status": "風險升溫",
+      "desc": "美國可能收緊晶片出口管制、荷莫茲海峽衝突與Fed升息預期同步提高市場不確定性。",
+      "trend": "up"
+    }
+  },
+  "the_big_three": [
+    {
+      "rank": 1,
+      "category": "台灣股市",
+      "topic": "台股加權指數",
+      "headline": "台股加權指數重挫逾2,000點，創今年第四大單日跌幅",
+      "why_it_matters": "台股單日重挫逾5%，反映晶片管制與AI產業風險已直接衝擊台灣科技權值股與市場信心。",
+      "key_metric": "下跌2,077.18點、跌幅5.07%",
+      "url": "https://focustaiwan.tw/business/202612070013"
+    },
+    {
+      "rank": 2,
+      "category": "AI",
+      "topic": "AI Agent",
+      "headline": "AWS re:Invent 2026聚焦AI Agent，發布多項代理建置與治理服務",
+      "why_it_matters": "AWS集中發布AI Agent建置與治理能力，顯示企業AI應用正由模型競賽轉向代理系統落地與管理。",
+      "key_metric": "",
+      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/"
+    },
+    {
+      "rank": 3,
+      "category": "投資市場",
+      "topic": "美國公債殖利率",
+      "headline": "美國10年期公債殖利率維持5%以上，市場聚焦Fed利率決策與國債標售",
+      "why_it_matters": "美國公債殖利率維持高檔且市場預期Fed持續升息，將影響全球科技股估值與資金成本。",
+      "key_metric": "10年期殖利率約5.04%",
+      "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
+    }
+  ],
+  "sector_bottom_lines": {
+    "AI": "AI Agent、開源模型與企業級AI部署持續加速，AWS成為本輪技術與生態系焦點。",
+    "New technology": "XR、人形機器人、量子運算、CPO與低軌衛星同步推進，顯示下一波算力與終端平台競賽展開。",
+    "投資市場": "市場聚焦Fed升息預期、美元強勢與中東風險，風險資產承受壓力。",
+    "台灣股市": "外資與法人同步調節，AI供應鏈與半導體權值股成為市場波動核心。",
+    "美國股市": "AI相關股票分化加劇，雲端與企業AI軟體成長延續，但半導體與大型科技股面臨估值壓力。"
+  },
+  "impact_chain": [
+    {
+      "trigger": "美國可能收緊晶片出口管制與NVIDIA事件",
+      "impacted_area": "台灣半導體與AI供應鏈",
+      "key_beneficiaries": ""
+    },
+    {
+      "trigger": "AWS re:Invent 2026發布AI Agent、Trainium3SR與開源模型Ergo",
+      "impacted_area": "企業AI導入與雲端AI基礎設施",
+      "key_beneficiaries": "AWS、Amazon"
+    },
+    {
+      "trigger": "Google投資170億美元建設AI資料中心",
+      "impacted_area": "AI資料中心與算力基建",
+      "key_beneficiaries": "Google"
+    },
+    {
+      "trigger": "NVIDIA推動CPO商業化部署",
+      "impacted_area": "矽光子、高速互連與AI資料中心",
+      "key_beneficiaries": "NVIDIA、Lambda"
+    },
+    {
+      "trigger": "荷莫茲海峽航運風險升高",
+      "impacted_area": "能源市場與全球風險資產",
+      "key_beneficiaries": ""
+    }
+  ],
+  "tomorrow_watchlist": [
+    "Google與Samsung Android XR智慧眼鏡將於2026-12-10正式上市",
+    "聯準會（Fed）預計於2026-12-09公布利率決策",
+    "Amazon Leo與Space42低軌衛星寬頻服務預計於2027年第4季啟用"
+  ],
+  "market_noise": [
+    {
+      "title": "NVIDIA事件與美國晶片管制衝擊，台積電外資持股降至20年低點",
+      "category": "台灣股市",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares"
+    },
+    {
+      "title": "AI股重挫拖累美股，四大指數週線表現分化",
+      "category": "美國股市",
+      "source": "Associated Press（AP News）",
+      "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06"
+    }
+  ]
+}
