@@ -1,0 +1,2825 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Daily Report · 全球科技與財經決策日報 - 2026年12月28日</title>
+    <meta name="description" content="每日全球科技、AI、半導體、Notebook/ODM、台股美股與宏觀市場決策情報">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* 預設深色主題（彭博深曜藍黑調） */
+            --bg-body: #070b14;
+            --bg-surface: #0e1526;
+            --bg-surface-elevated: #131c33;
+            --bg-card: rgba(16, 24, 44, 0.85);
+            --bg-card-hover: rgba(24, 36, 66, 0.95);
+            --bg-lead-hero: linear-gradient(135deg, rgba(16, 32, 60, 0.9), rgba(12, 20, 38, 0.95));
+            
+            --border-subtle: rgba(148, 163, 184, 0.12);
+            --border-focus: rgba(56, 189, 248, 0.45);
+            --border-card: rgba(56, 189, 248, 0.16);
+            
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --text-dim: #64748b;
+            
+            --accent-cyan: #38bdf8;
+            --accent-blue: #3b82f6;
+            --accent-indigo: #6366f1;
+            --accent-purple: #a855f7;
+            --accent-green: #10b981;
+            --accent-amber: #f59e0b;
+            --accent-rose: #f43f5e;
+            
+            --shadow-subtle: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
+            --shadow-glow: 0 0 25px -5px rgba(56, 189, 248, 0.25);
+            
+            --radius-lg: 16px;
+            --radius-md: 10px;
+            --radius-sm: 6px;
+        }
+
+        /* 淺色主題支援（金融時報風格清爽紙質感） */
+        [data-theme="light"] {
+            --bg-body: #f8fafc;
+            --bg-surface: #ffffff;
+            --bg-surface-elevated: #f1f5f9;
+            --bg-card: #ffffff;
+            --bg-card-hover: #f8fafc;
+            --bg-lead-hero: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+            
+            --border-subtle: rgba(148, 163, 184, 0.3);
+            --border-focus: rgba(2, 132, 199, 0.6);
+            --border-card: rgba(2, 132, 199, 0.2);
+            
+            --text-primary: #0f172a;
+            --text-secondary: #334155;
+            --text-muted: #64748b;
+            --text-dim: #94a3b8;
+            
+            --accent-cyan: #0284c7;
+            --accent-blue: #2563eb;
+            --accent-indigo: #4f46e5;
+            --accent-purple: #9333ea;
+            --accent-green: #059669;
+            --accent-amber: #d97706;
+            --accent-rose: #e11d48;
+            
+            --shadow-subtle: 0 4px 16px -2px rgba(0, 0, 0, 0.08);
+            --shadow-glow: 0 0 20px -5px rgba(2, 132, 199, 0.2);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding-bottom: 90px;
+            background-image: 
+                radial-gradient(circle at 10% 0%, rgba(56, 189, 248, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 90% 20%, rgba(99, 102, 241, 0.06) 0%, transparent 45%);
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .container {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 24px 20px;
+        }
+
+        /* --- 頂部金融終端 Header --- */
+        .terminal-header {
+            background: var(--bg-surface);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            padding: 24px 30px;
+            margin-bottom: 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            box-shadow: var(--shadow-subtle);
+            position: relative;
+            overflow: hidden;
+        }
+        .terminal-header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-cyan), var(--accent-indigo), var(--accent-purple), var(--accent-green));
+        }
+
+        .brand-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(56, 189, 248, 0.12);
+            color: var(--accent-cyan);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 8px;
+        }
+        .live-dot {
+            width: 7px;
+            height: 7px;
+            background-color: var(--accent-green);
+            border-radius: 50%;
+            box-shadow: 0 0 8px var(--accent-green);
+            animation: pulse-glow 2s infinite ease-in-out;
+        }
+        @keyframes pulse-glow {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.3; transform: scale(0.85); }
+        }
+
+        .header-title {
+            font-size: 28px;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+            margin-bottom: 4px;
+        }
+        .header-subtitle {
+            color: var(--text-muted);
+            font-size: 13px;
+            letter-spacing: 0.4px;
+        }
+        .header-meta-bar {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            font-size: 12.5px;
+            color: var(--text-secondary);
+            margin-top: 10px;
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .header-meta-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            padding: 8px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-card);
+            background: var(--bg-surface-elevated);
+            color: var(--text-primary);
+            font-size: 12.5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            user-select: none;
+        }
+        .btn:hover {
+            border-color: var(--accent-cyan);
+            color: var(--accent-cyan);
+            transform: translateY(-1px);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.25), rgba(99, 102, 241, 0.25));
+            border-color: var(--accent-cyan);
+            color: var(--text-primary);
+        }
+
+        /* --- 模組 2: 今日一句話 (Executive Takeaway) --- */
+        .takeaway-banner {
+            background: linear-gradient(90deg, rgba(56, 189, 248, 0.12), rgba(99, 102, 241, 0.08));
+            border-left: 5px solid var(--accent-cyan);
+            border-radius: 0 var(--radius-md) var(--radius-md) 0;
+            padding: 18px 24px;
+            margin-bottom: 22px;
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            box-shadow: var(--shadow-subtle);
+        }
+        .takeaway-icon {
+            font-size: 24px;
+            color: var(--accent-amber);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        .takeaway-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--accent-cyan);
+            font-weight: 800;
+            margin-bottom: 3px;
+        }
+        .takeaway-text {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.55;
+        }
+
+        /* --- 模組 3: 市場溫度與多空風向儀表板 (Market Sentiment) --- */
+        .sentiment-section {
+            margin-bottom: 24px;
+        }
+        .section-tag-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+        .section-tag-title {
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .sentiment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 14px;
+        }
+        .sentiment-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-top: 3px solid var(--indicator-color);
+            border-radius: var(--radius-md);
+            padding: 16px 18px;
+            box-shadow: var(--shadow-subtle);
+            transition: all 0.25s ease;
+        }
+        .sentiment-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.3);
+        }
+        .sentiment-card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .sentiment-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        .sentiment-badge {
+            font-size: 11.5px;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 6px;
+            border: 1px solid;
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .sentiment-desc {
+            font-size: 12.5px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* --- 模組 4: 今日必看 3 件事 (The Big 3 特刊頭條) --- */
+        .big-three-section {
+            margin-bottom: 30px;
+        }
+        .big-three-grid {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr 1fr;
+            gap: 18px;
+        }
+        .big-three-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-subtle);
+            transition: all 0.25s ease;
+            position: relative;
+        }
+        .big-three-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--border-focus);
+            box-shadow: 0 12px 30px -6px rgba(0, 0, 0, 0.45);
+        }
+        .big-three-card.hero-lead {
+            background: var(--bg-lead-hero);
+            border-color: rgba(56, 189, 248, 0.35);
+        }
+        .hero-label {
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            color: var(--accent-amber);
+            background: rgba(245, 158, 11, 0.15);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            padding: 2px 8px;
+            border-radius: 10px;
+            margin-left: auto;
+        }
+        .big-three-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+        .big-three-rank {
+            font-size: 26px;
+            font-weight: 900;
+            font-family: 'JetBrains Mono', monospace;
+            line-height: 1;
+        }
+        .big-three-tags {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+        }
+        .badge-cat {
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 12px;
+            border: 1px solid;
+        }
+        .badge-topic {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+        .big-three-headline {
+            font-size: 17px;
+            font-weight: 800;
+            line-height: 1.45;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+            letter-spacing: -0.2px;
+        }
+        .big-three-card.hero-lead .big-three-headline {
+            font-size: 19px;
+        }
+        .why-it-matters-box {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: var(--radius-sm);
+            padding: 12px 14px;
+            margin-bottom: 16px;
+            flex-grow: 1;
+        }
+        .box-label {
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            color: var(--accent-cyan);
+            margin-bottom: 4px;
+            text-transform: uppercase;
+        }
+        .box-content {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .big-three-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 14px;
+            margin-top: auto;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .metric-pill {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--text-muted);
+            font-family: 'JetBrains Mono', monospace;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .link-btn-hero {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent-cyan);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: all 0.2s ease;
+        }
+        .link-btn-hero:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        /* --- 模組 5: 產業影響鏈 (Supply Chain Impact Matrix) --- */
+        .impact-section {
+            margin-bottom: 30px;
+        }
+        .impact-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .impact-chain-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 16px 20px;
+            display: grid;
+            grid-template-columns: 1fr auto 1.2fr auto 1.4fr;
+            align-items: center;
+            gap: 16px;
+            box-shadow: var(--shadow-subtle);
+        }
+        .impact-node {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .node-badge {
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+        }
+        .trigger-node .node-badge { color: var(--accent-amber); }
+        .process-node .node-badge { color: var(--accent-cyan); }
+        .target-node .node-badge { color: var(--accent-green); }
+        .node-title {
+            font-size: 13px;
+            color: var(--text-primary);
+            line-height: 1.5;
+            font-weight: 600;
+        }
+        .highlighted-stocks {
+            color: var(--accent-green);
+            font-weight: 700;
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .impact-arrow {
+            color: var(--text-dim);
+            font-size: 16px;
+            font-weight: 900;
+        }
+
+        /* --- 快捷看盤看板 (Stats Bar) --- */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 14px;
+            margin-bottom: 22px;
+        }
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-left: 4px solid var(--card-accent, var(--accent-cyan));
+            border-radius: var(--radius-md);
+            padding: 14px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--card-accent, var(--accent-cyan));
+            box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.35);
+        }
+        .stat-info .stat-name {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 3px;
+        }
+        .stat-info .stat-num {
+            font-size: 22px;
+            font-weight: 800;
+            font-family: 'JetBrains Mono', monospace;
+            color: var(--text-primary);
+            line-height: 1.1;
+        }
+        .stat-unit {
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--text-dim);
+            margin-left: 2px;
+        }
+        .stat-icon-wrapper {
+            font-size: 20px;
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* --- 工具列 (搜尋與篩選) --- */
+        .toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 26px;
+            padding: 12px 18px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-subtle);
+            position: sticky;
+            top: 10px;
+            z-index: 99;
+        }
+        .search-box {
+            flex: 1;
+            min-width: 260px;
+            position: relative;
+        }
+        .search-input {
+            width: 100%;
+            padding: 9px 14px 9px 38px;
+            background: var(--bg-surface-elevated);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-sm);
+            color: var(--text-primary);
+            font-size: 13.5px;
+            outline: none;
+            transition: all 0.2s ease;
+        }
+        .search-input:focus {
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 14px rgba(56, 189, 248, 0.2);
+        }
+        .search-icon {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-dim);
+            font-size: 14px;
+        }
+        .filter-tabs {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .tab-btn {
+            padding: 5px 14px;
+            border-radius: 18px;
+            font-size: 12px;
+            font-weight: 600;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-surface-elevated);
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            user-select: none;
+        }
+        .tab-btn.active, .tab-btn:hover {
+            background: rgba(56, 189, 248, 0.16);
+            color: var(--accent-cyan);
+            border-color: var(--accent-cyan);
+        }
+
+        /* --- 模組 6 & 7: 各大板塊與新聞卡片庫 --- */
+        .category-section {
+            margin-bottom: 28px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-subtle);
+        }
+        .section-header {
+            padding: 16px 22px;
+            background: var(--bg-surface-elevated);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            user-select: none;
+        }
+        .section-header:hover {
+            filter: brightness(1.05);
+        }
+        .section-header-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .section-icon-box {
+            width: 38px;
+            height: 38px;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            border: 1px solid;
+            flex-shrink: 0;
+        }
+        .section-title {
+            font-size: 17px;
+            font-weight: 800;
+            letter-spacing: -0.2px;
+        }
+        .section-subtitle {
+            display: block;
+            font-size: 10.5px;
+            font-weight: 600;
+            color: var(--text-dim);
+            letter-spacing: 0.8px;
+        }
+        .section-count-badge {
+            padding: 2px 10px;
+            border-radius: 14px;
+            font-size: 11.5px;
+            font-weight: 700;
+            border: 1px solid;
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .toggle-arrow {
+            color: var(--text-muted);
+            font-size: 12px;
+            transition: transform 0.3s ease;
+        }
+        .toggle-arrow.collapsed {
+            transform: rotate(-90deg);
+        }
+
+        /* 板塊一句話結論 (Sector Bottom Line) */
+        .section-bottom-line-bar {
+            background: rgba(0, 0, 0, 0.15);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 10px 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12.5px;
+        }
+        .bottom-line-tag {
+            font-weight: 800;
+            font-size: 11px;
+            flex-shrink: 0;
+            letter-spacing: 0.5px;
+        }
+        .bottom-line-text {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .section-body {
+            padding: 20px;
+            display: block;
+        }
+        .section-body.collapsed {
+            display: none;
+        }
+
+        /* 新聞卡片 Grid */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+            gap: 16px;
+        }
+        .news-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.25s ease;
+        }
+        .news-card:hover {
+            border-color: var(--border-focus);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px -5px rgba(0, 0, 0, 0.35);
+        }
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .topic-tag {
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: var(--radius-sm);
+            border: 1px solid;
+        }
+        .pub-time {
+            font-size: 11px;
+            color: var(--text-dim);
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .card-meta {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 6px;
+        }
+        .quality-badge {
+            font-size: 10.5px;
+            font-weight: 700;
+            padding: 1px 6px;
+            border-radius: var(--radius-sm);
+            border: 1px solid currentColor;
+            white-space: nowrap;
+        }
+        .quality-stale {
+            color: var(--accent-amber);
+        }
+        .quality-missing {
+            color: var(--text-dim);
+        }
+        .news-card.is-missing {
+            opacity: 0.6;
+        }
+        .link-unavailable {
+            color: var(--text-dim);
+            cursor: default;
+        }
+        .card-title {
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            line-height: 1.45;
+            letter-spacing: -0.2px;
+        }
+
+        /* 摘要展開/收合核心樣式 */
+        .summary-wrapper {
+            margin-bottom: 12px;
+            flex-grow: 1;
+        }
+        .card-summary {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            transition: all 0.3s ease;
+            word-break: break-word;
+        }
+        .card-summary.clamped {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .expand-btn {
+            background: transparent;
+            border: none;
+            color: var(--accent-cyan);
+            font-size: 11.5px;
+            font-weight: 600;
+            cursor: pointer;
+            padding: 4px 0 0 0;
+            margin-top: 2px;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: color 0.2s;
+            outline: none;
+        }
+        .expand-btn:hover {
+            text-decoration: underline;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 10px;
+            margin-top: 4px;
+            font-size: 11.5px;
+        }
+        .source-tag {
+            color: var(--text-muted);
+            max-width: 170px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .link-btn {
+            color: var(--accent-cyan);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            transition: all 0.2s ease;
+            background: rgba(56, 189, 248, 0.08);
+            padding: 3px 9px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+        .link-btn:hover {
+            background: var(--accent-cyan);
+            color: #070b14;
+        }
+
+        /* --- 模組 8 & 9: 雜訊速報 & 明日觀察清單 --- */
+        .bottom-intel-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .bottom-intel-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            box-shadow: var(--shadow-subtle);
+        }
+        .bottom-intel-header {
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border-subtle);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .watchlist-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .watchlist-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.55;
+        }
+        .watchlist-bullet {
+            font-size: 10.5px;
+            font-weight: 800;
+            font-family: 'JetBrains Mono', monospace;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent-cyan);
+            padding: 1px 6px;
+            border-radius: 4px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        .noise-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .noise-item {
+            font-size: 12.5px;
+            color: var(--text-muted);
+            line-height: 1.5;
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .noise-cat {
+            color: var(--accent-purple);
+            font-weight: 600;
+        }
+        .noise-title {
+            color: var(--text-secondary);
+            text-decoration: none;
+        }
+        .noise-title:hover {
+            color: var(--accent-cyan);
+            text-decoration: underline;
+        }
+        .noise-source {
+            color: var(--text-dim);
+            font-size: 11.5px;
+        }
+
+        /* --- 模組 10: 資料來源與金融合規免責聲明 --- */
+        .footer-compliance {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 20px 24px;
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+        .footer-sources {
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+        .footer-disclaimer {
+            font-size: 11px;
+            color: var(--text-dim);
+        }
+
+        /* --- 手機專屬底部浮動導航列 (Mobile Bottom Nav Bar) --- */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(14, 21, 38, 0.95);
+            backdrop-filter: blur(16px);
+            border-top: 1px solid var(--border-subtle);
+            padding: 8px 16px;
+            z-index: 999;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .bottom-nav-item {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            font-size: 11px;
+            font-weight: 600;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3px;
+            cursor: pointer;
+            padding: 4px 8px;
+        }
+        .bottom-nav-item:hover, .bottom-nav-item.active {
+            color: var(--accent-cyan);
+        }
+        .bottom-nav-icon {
+            font-size: 16px;
+        }
+
+        /* --- 列印與 PDF 匯出最佳化樣式 --- */
+        @media print {
+            body {
+                background: #ffffff !important;
+                color: #0f172a !important;
+                background-image: none !important;
+            }
+            .terminal-header, .sentiment-card, .big-three-card, .impact-chain-card, .category-section, .news-card, .bottom-intel-card, .footer-compliance {
+                background: #ffffff !important;
+                border: 1px solid #cbd5e1 !important;
+                box-shadow: none !important;
+                color: #0f172a !important;
+                break-inside: avoid;
+            }
+            .header-title, .big-three-headline, .card-title, .node-title, .takeaway-text {
+                color: #0f172a !important;
+            }
+            .toolbar, .header-actions, .toggle-arrow, .expand-btn, .mobile-bottom-bar {
+                display: none !important;
+            }
+            .card-summary.clamped {
+                display: block !important;
+            }
+            .card-summary, p {
+                color: #334155 !important;
+            }
+            .section-body {
+                display: block !important;
+            }
+        }
+
+        /* --- RWD 斷點優化 --- */
+        @media (max-width: 1024px) {
+            .big-three-grid {
+                grid-template-columns: 1fr;
+            }
+            .impact-chain-card {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+            .impact-arrow {
+                text-align: center;
+                transform: rotate(90deg);
+            }
+            .bottom-intel-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .terminal-header {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 18px;
+            }
+            .header-actions {
+                width: 100%;
+                justify-content: flex-start;
+            }
+            .toolbar {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .filter-tabs {
+                overflow-x: auto;
+                padding-bottom: 4px;
+            }
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            .container {
+                padding-bottom: 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 模組 1: 頂部金融終端 Header -->
+        <header class="terminal-header" id="topHeader">
+            <div class="header-title-area">
+                <div class="brand-pill">
+                    <span class="live-dot"></span>
+                    SNAKE INTELLIGENCE · 決策級情報監測
+                </div>
+                <h1 class="header-title">Snake Daily Report</h1>
+                <p class="header-subtitle">GLOBAL TECH & CAPITAL MARKETS TERMINAL · 全球科技與資本市場日報</p>
+                <div class="header-meta-bar">
+                    <span class="header-meta-item">📅 2026年12月28日</span>
+                    <span class="header-meta-item">🕒 監測產出時間：2026-12-28 18:34:46</span>
+                    <span class="header-meta-item">📊 收錄 46 則（未取得 0 · 舊聞 0 · 僅搜尋頁 0）</span>
+                    <span class="header-meta-item">🤖 AI 分析：Microsoft 365 Copilot</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="btn" onclick="toggleTheme()" id="themeBtn" title="切換深色/淺色模式">🌓 切換外觀</button>
+                <button class="btn btn-primary" onclick="toggleAllSummaries()">📖 展開/收合全部摘要</button>
+                <button class="btn" onclick="toggleAllSections()">📂 展開/折疊板塊</button>
+                <button class="btn" onclick="window.print()">🖨️ 列印/PDF</button>
+            </div>
+        </header>
+
+        <!-- 模組 2: 今日一句話 (Executive Takeaway) -->
+        
+        <div class="takeaway-banner">
+            <span class="takeaway-icon">💡</span>
+            <div>
+                <div class="takeaway-label">EXECUTIVE TAKEAWAY · 今日一句話核心定調</div>
+                <div class="takeaway-text">AI技術與基礎建設持續擴張，但全球股市受升息預期、晶片出口限制及地緣政治風險壓抑，資金轉向選擇性布局，半導體供應鏈呈現高階載板需求強勁、記憶體價格走弱的分化格局。</div>
+            </div>
+        </div>
+        
+
+        
+        <!-- 模組 3: 市場溫度與多空風向儀表板 (Market Sentiment) -->
+        <section class="sentiment-section" id="sentimentSection">
+            <div class="section-tag-header">
+                <span class="section-tag-title">🌡️ 市場溫度與多空風向儀表板 (MARKET SENTIMENT & RISK PULSE)</span>
+            </div>
+            <div class="sentiment-grid">
+                
+        <div class="sentiment-card" style="--indicator-color: var(--accent-cyan);">
+            <div class="sentiment-card-top">
+                <span class="sentiment-title">🚀 全球科技動能</span>
+                <span class="sentiment-badge" style="background: var(--accent-cyan)18; color: var(--accent-cyan); border-color: var(--accent-cyan)44;">
+                    ▲ 強勢創新
+                </span>
+            </div>
+            <div class="sentiment-desc">第四季生成式AI模型發布量達228款，2奈米邊緣AI、1.4奈米製程及矽光子CPO技術持續推進。</div>
+        </div>
+        
+        <div class="sentiment-card" style="--indicator-color: var(--accent-amber);">
+            <div class="sentiment-card-top">
+                <span class="sentiment-title">⚖️ 宏觀資本流向</span>
+                <span class="sentiment-badge" style="background: var(--accent-amber)18; color: var(--accent-amber); border-color: var(--accent-amber)44;">
+                    ◆ 資金分化
+                </span>
+            </div>
+            <div class="sentiment-desc">MSCI全球指數下跌0.2%，美元指數升至106.4；台股三大法人逆勢買超26.31億元，顯示全球避險與台股局部布局並存。</div>
+        </div>
+        
+        <div class="sentiment-card" style="--indicator-color: var(--accent-green);">
+            <div class="sentiment-card-top">
+                <span class="sentiment-title">🏭 硬體供應鏈景氣</span>
+                <span class="sentiment-badge" style="background: var(--accent-green)18; color: var(--accent-green); border-color: var(--accent-green)44;">
+                    ◆ 兩極分化
+                </span>
+            </div>
+            <div class="sentiment-desc">AI需求推升2027年高階ABF載板預估供需缺口至25%，但NAND Flash現貨價自高點下跌59%，PC廠亦面臨記憶體庫存壓力。</div>
+        </div>
+        
+        <div class="sentiment-card" style="--indicator-color: var(--accent-purple);">
+            <div class="sentiment-card-top">
+                <span class="sentiment-title">🛡️ 總體市場風險</span>
+                <span class="sentiment-badge" style="background: var(--accent-purple)18; color: var(--accent-purple); border-color: var(--accent-purple)44;">
+                    ▲ 風險升高
+                </span>
+            </div>
+            <div class="sentiment-desc">美國AI晶片出口限制、地緣政治緊張及聯準會升息預期共同壓抑市場，10年期美債殖利率維持5%以上。</div>
+        </div>
+        
+            </div>
+        </section>
+    
+
+        <!-- 模組 4: 今日必看 3 件事 (The Big 3 特刊頭條) -->
+        <section class="big-three-section" id="bigThreeSection">
+            <div class="section-tag-header">
+                <span class="section-tag-title" style="color: var(--accent-cyan);">🔥 今日必看 3 件事 (THE BIG 3 · HEAVYWEIGHT CATALYSTS)</span>
+                <span style="font-size: 11px; color: var(--text-dim); font-family: 'JetBrains Mono', monospace;">30-SECOND EXECUTIVE BRIEF</span>
+            </div>
+            <div class="big-three-grid">
+                
+        <div class="big-three-card hero-lead">
+            <div class="big-three-header">
+                <div class="big-three-rank" style="color: #34d399;">#01</div>
+                <div class="big-three-tags">
+                    <span class="badge-cat" style="background: #34d39918; color: #34d399; border-color: #34d39940;">投資市場</span>
+                    <span class="badge-topic">全球主要股市指數</span>
+                </div>
+                <span class="hero-label">★ TOP STORY OF THE DAY</span>
+            </div>
+            <h3 class="big-three-headline">全球股市年底承壓！美國對中晶片出口限制與地緣政治風險升溫，亞股普遍下跌</h3>
+            
+            <div class="why-it-matters-box">
+                <div class="box-label">💡 為什麼重要 (WHY IT MATTERS)</div>
+                <p class="box-content">全球股市同步承壓，反映AI晶片出口限制與地緣政治風險已影響市場風險偏好，科技股與半導體產業面臨政策不確定性。</p>
+            </div>
+            
+            <div class="big-three-footer">
+                <div class="metric-pill"><span class="metric-icon">📊</span><span class="metric-text">MSCI全球指數下跌0.2%；那斯達克100期貨下跌1%；標普500期貨下跌0.5%</span></div>
+                <a href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/" target="_blank" rel="noopener noreferrer" class="link-btn-hero">開啟原文直連 <span class="arrow-icon">↗</span></a>
+            </div>
+        </div>
+        
+        <div class="big-three-card">
+            <div class="big-three-header">
+                <div class="big-three-rank" style="color: #f472b6;">#02</div>
+                <div class="big-three-tags">
+                    <span class="badge-cat" style="background: #f472b618; color: #f472b6; border-color: #f472b640;">台灣股市</span>
+                    <span class="badge-topic">記憶體產業</span>
+                </div>
+                
+            </div>
+            <h3 class="big-three-headline">記憶體價格反轉警訊！NAND Flash現貨價重挫59%，法人示警南亞科、華邦電獲利高峰恐已過</h3>
+            
+            <div class="why-it-matters-box">
+                <div class="box-label">💡 為什麼重要 (WHY IT MATTERS)</div>
+                <p class="box-content">記憶體價格大幅回落，可能壓縮南亞科、華邦電獲利，並增加威剛、創見等模組廠的庫存跌價風險，成為台灣電子供應鏈的重要警訊。</p>
+            </div>
+            
+            <div class="big-three-footer">
+                <div class="metric-pill"><span class="metric-icon">📊</span><span class="metric-text">NAND Flash現貨價自高點下跌59%</span></div>
+                <a href="https://wantrich.chinatimes.com/news/20261228900076-420101" target="_blank" rel="noopener noreferrer" class="link-btn-hero">開啟原文直連 <span class="arrow-icon">↗</span></a>
+            </div>
+        </div>
+        
+        <div class="big-three-card">
+            <div class="big-three-header">
+                <div class="big-three-rank" style="color: #818cf8;">#03</div>
+                <div class="big-three-tags">
+                    <span class="badge-cat" style="background: #818cf818; color: #818cf8; border-color: #818cf840;">New technology</span>
+                    <span class="badge-topic">矽光子與CPO</span>
+                </div>
+                
+            </div>
+            <h3 class="big-three-headline">台灣矽光子國家隊成軍！經濟部攜手20家企業布局CPO，目標2031年全球市占率達50%</h3>
+            
+            <div class="why-it-matters-box">
+                <div class="box-label">💡 為什麼重要 (WHY IT MATTERS)</div>
+                <p class="box-content">台灣整合企業資源發展矽光子與CPO，有助於建立高速光互連技術及驗測能力，掌握AI資料中心升級帶來的產業機會。</p>
+            </div>
+            
+            <div class="big-three-footer">
+                <div class="metric-pill"><span class="metric-icon">📊</span><span class="metric-text">20家企業參與；3.2 Tbps光電模組；投入2億元建置驗測實驗室；2031年全球市占率目標50%</span></div>
+                <a href="https://news.cnyes.com/news/id/6706722" target="_blank" rel="noopener noreferrer" class="link-btn-hero">開啟原文直連 <span class="arrow-icon">↗</span></a>
+            </div>
+        </div>
+        
+            </div>
+        </section>
+
+        
+        <!-- 模組 5: 產業影響鏈矩陣 (Supply Chain Impact Matrix) -->
+        <section class="impact-section" id="impactSection">
+            <div class="section-tag-header">
+                <span class="section-tag-title" style="color: var(--accent-green);">🔗 產業影響鏈矩陣 (SUPPLY CHAIN IMPACT MATRIX)</span>
+                <span style="font-size: 11px; color: var(--text-dim); font-family: 'JetBrains Mono', monospace;">TRIGGER ➔ COMPONENT ➔ STOCKS</span>
+            </div>
+            <div class="impact-grid">
+                
+        <div class="impact-chain-card">
+            <div class="impact-node trigger-node">
+                <div class="node-badge">⚡ 驅動事件 (TRIGGER)</div>
+                <div class="node-title">美國推動新一輪AI晶片出口限制</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node process-node">
+                <div class="node-badge">⚙️ 規格/零組件影響 (IMPACT)</div>
+                <div class="node-title">AI晶片銷售、半導體供應鏈及科技股估值</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node target-node">
+                <div class="node-badge">🎯 台美關鍵受惠標的 (BENEFICIARIES)</div>
+                <div class="node-title highlighted-stocks"></div>
+            </div>
+        </div>
+        
+        <div class="impact-chain-card">
+            <div class="impact-node trigger-node">
+                <div class="node-badge">⚡ 驅動事件 (TRIGGER)</div>
+                <div class="node-title">市場預期聯準會2027年1月升息25個基點</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node process-node">
+                <div class="node-badge">⚙️ 規格/零組件影響 (IMPACT)</div>
+                <div class="node-title">美元匯率、美國公債殖利率、黃金及全球風險性資產</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node target-node">
+                <div class="node-badge">🎯 台美關鍵受惠標的 (BENEFICIARIES)</div>
+                <div class="node-title highlighted-stocks"></div>
+            </div>
+        </div>
+        
+        <div class="impact-chain-card">
+            <div class="impact-node trigger-node">
+                <div class="node-badge">⚡ 驅動事件 (TRIGGER)</div>
+                <div class="node-title">AI伺服器與1.6T高速交換器推升高階材料需求</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node process-node">
+                <div class="node-badge">⚙️ 規格/零組件影響 (IMPACT)</div>
+                <div class="node-title">ABF載板、高階CCL及PCB供應鏈</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node target-node">
+                <div class="node-badge">🎯 台美關鍵受惠標的 (BENEFICIARIES)</div>
+                <div class="node-title highlighted-stocks">台光電、台燿、聯茂、欣興</div>
+            </div>
+        </div>
+        
+        <div class="impact-chain-card">
+            <div class="impact-node trigger-node">
+                <div class="node-badge">⚡ 驅動事件 (TRIGGER)</div>
+                <div class="node-title">NAND Flash現貨價自高點下跌59%，DDR4與DDR5價格同步走弱</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node process-node">
+                <div class="node-badge">⚙️ 規格/零組件影響 (IMPACT)</div>
+                <div class="node-title">記憶體製造商獲利、模組廠庫存評價及PC供應鏈</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node target-node">
+                <div class="node-badge">🎯 台美關鍵受惠標的 (BENEFICIARIES)</div>
+                <div class="node-title highlighted-stocks"></div>
+            </div>
+        </div>
+        
+        <div class="impact-chain-card">
+            <div class="impact-node trigger-node">
+                <div class="node-badge">⚡ 驅動事件 (TRIGGER)</div>
+                <div class="node-title">台灣經濟部攜手20家企業推動矽光子與CPO技術</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node process-node">
+                <div class="node-badge">⚙️ 規格/零組件影響 (IMPACT)</div>
+                <div class="node-title">高速光互連、光電模組、CPO驗測及AI資料中心</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node target-node">
+                <div class="node-badge">🎯 台美關鍵受惠標的 (BENEFICIARIES)</div>
+                <div class="node-title highlighted-stocks">聯發科、上詮</div>
+            </div>
+        </div>
+        
+        <div class="impact-chain-card">
+            <div class="impact-node trigger-node">
+                <div class="node-badge">⚡ 驅動事件 (TRIGGER)</div>
+                <div class="node-title">AI資料中心持續擴張，2027年美國預估有34GW容量進入施工階段</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node process-node">
+                <div class="node-badge">⚙️ 規格/零組件影響 (IMPACT)</div>
+                <div class="node-title">資料中心基礎建設、電力供應及AI算力服務</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node target-node">
+                <div class="node-badge">🎯 台美關鍵受惠標的 (BENEFICIARIES)</div>
+                <div class="node-title highlighted-stocks">鴻海、緯創、技嘉</div>
+            </div>
+        </div>
+        
+        <div class="impact-chain-card">
+            <div class="impact-node trigger-node">
+                <div class="node-badge">⚡ 驅動事件 (TRIGGER)</div>
+                <div class="node-title">華爾街投資焦點轉向AI超大規模雲端業者</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node process-node">
+                <div class="node-badge">⚙️ 規格/零組件影響 (IMPACT)</div>
+                <div class="node-title">雲端運算、AI基礎建設及企業AI服務</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node target-node">
+                <div class="node-badge">🎯 台美關鍵受惠標的 (BENEFICIARIES)</div>
+                <div class="node-title highlighted-stocks">亞馬遜、微軟、Alphabet、Meta</div>
+            </div>
+        </div>
+        
+        <div class="impact-chain-card">
+            <div class="impact-node trigger-node">
+                <div class="node-badge">⚡ 驅動事件 (TRIGGER)</div>
+                <div class="node-title">企業AI從通用模型轉向產業專用系統</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node process-node">
+                <div class="node-badge">⚙️ 規格/零組件影響 (IMPACT)</div>
+                <div class="node-title">企業軟體、產業知識整合及業務流程自動化</div>
+            </div>
+            <div class="impact-arrow">➔</div>
+            <div class="impact-node target-node">
+                <div class="node-badge">🎯 台美關鍵受惠標的 (BENEFICIARIES)</div>
+                <div class="node-title highlighted-stocks"></div>
+            </div>
+        </div>
+        
+            </div>
+        </section>
+    
+
+        <!-- 看盤統計看盤卡片 -->
+        <div class="stats-bar">
+            
+            <div class="stat-card" onclick="scrollToSection('A')" style="--card-accent: #38bdf8;">
+                <div class="stat-info">
+                    <div class="stat-name">AI</div>
+                    <div class="stat-num">10 <span class="stat-unit">則</span></div>
+                </div>
+                <div class="stat-icon-wrapper" style="background: #38bdf815; color: #38bdf8;">
+                    🤖
+                </div>
+            </div>
+            <div class="stat-card" onclick="scrollToSection('B')" style="--card-accent: #818cf8;">
+                <div class="stat-info">
+                    <div class="stat-name">New technology</div>
+                    <div class="stat-num">10 <span class="stat-unit">則</span></div>
+                </div>
+                <div class="stat-icon-wrapper" style="background: #818cf815; color: #818cf8;">
+                    💻
+                </div>
+            </div>
+            <div class="stat-card" onclick="scrollToSection('C')" style="--card-accent: #34d399;">
+                <div class="stat-info">
+                    <div class="stat-name">投資市場</div>
+                    <div class="stat-num">8 <span class="stat-unit">則</span></div>
+                </div>
+                <div class="stat-icon-wrapper" style="background: #34d39915; color: #34d399;">
+                    📈
+                </div>
+            </div>
+            <div class="stat-card" onclick="scrollToSection('D')" style="--card-accent: #f472b6;">
+                <div class="stat-info">
+                    <div class="stat-name">台灣股市</div>
+                    <div class="stat-num">10 <span class="stat-unit">則</span></div>
+                </div>
+                <div class="stat-icon-wrapper" style="background: #f472b615; color: #f472b6;">
+                    ⚡
+                </div>
+            </div>
+            <div class="stat-card" onclick="scrollToSection('E')" style="--card-accent: #fbbf24;">
+                <div class="stat-info">
+                    <div class="stat-name">美國股市</div>
+                    <div class="stat-num">8 <span class="stat-unit">則</span></div>
+                </div>
+                <div class="stat-icon-wrapper" style="background: #fbbf2415; color: #fbbf24;">
+                    🌱
+                </div>
+            </div>
+        </div>
+
+        <!-- 工具列：即時關鍵字搜尋與分類快篩 -->
+        <div class="toolbar" id="filterToolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" class="search-input" placeholder="輸入關鍵字、主題、公司或股票代號（如：台積電、NVIDIA、聯準會、AI Agent）即時檢索..." oninput="filterNews()">
+            </div>
+            <div class="filter-tabs">
+                <button class="tab-btn active" data-category="all" onclick="filterCategory('all', this)">全部 (46)</button>
+                <button class="tab-btn" data-category="AI" onclick="filterCategory('AI', this)">AI (10)</button>
+                <button class="tab-btn" data-category="New technology" onclick="filterCategory('New technology', this)">New technology (10)</button>
+                <button class="tab-btn" data-category="投資市場" onclick="filterCategory('投資市場', this)">投資市場 (8)</button>
+                <button class="tab-btn" data-category="台灣股市" onclick="filterCategory('台灣股市', this)">台灣股市 (10)</button>
+                <button class="tab-btn" data-category="美國股市" onclick="filterCategory('美國股市', this)">美國股市 (8)</button>
+            </div>
+        </div>
+
+        <!-- 模組 6 & 7: 各大板塊新聞深度卡片庫 -->
+        <div id="allSections">
+            
+        <section class="category-section" id="section-A" data-category="AI">
+            <div class="section-header" onclick="toggleSection('A')">
+                <div class="section-header-left">
+                    <div class="section-icon-box" style="background: #38bdf818; color: #38bdf8; border-color: #38bdf840;">
+                        🤖
+                    </div>
+                    <div>
+                        <h3 class="section-title">AI動態</h3>
+                        <span class="section-subtitle">SECTOR INTELLIGENCE · 深度即時追蹤</span>
+                    </div>
+                    <span class="section-count-badge" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        10 則焦點
+                    </span>
+                </div>
+                <div class="section-header-right">
+                    <span class="toggle-arrow" id="arrow-A">▼</span>
+                </div>
+            </div>
+            
+            <div class="section-bottom-line-bar">
+                <span class="bottom-line-tag" style="color: #38bdf8;">📌 一句話結論</span>
+                <span class="bottom-line-text">生成式AI朝模型多元化、產業專用化及高效率推論發展，企業AI、邊緣運算與資料中心持續擴張，但電力需求與資安治理挑戰同步升高。</span>
+            </div>
+        
+            <div class="section-body" id="body-A">
+                <div class="news-grid">
+                    
+            <div class="news-card" data-category="AI" data-title="Amazon 首度開放第三方 AI Agent 接入購物平台，攜手 Instinct 推動代理式 AI 商務" data-topic="AI Agent" data-source="Malay Mail（法新社 AFP）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        AI Agent
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-22</span>
+                    </span>
+                </div>
+                <h4 class="card-title">Amazon 首度開放第三方 AI Agent 接入購物平台，攜手 Instinct 推動代理式 AI 商務</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">Amazon 首度與 AI 新創 Instinct 合作，允許第三方 AI Agent 搜尋商品並提供購物建議，打破過去限制外部代理存取平台的政策。目前交易仍須返回 Amazon 完成，象徵 AI Agent 正逐步從資訊助手邁向實際商務應用。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Malay Mail（法新社 AFP）">🏷️ Malay Mail（法新社 AFP）</span>
+                    <a href="https://www.malaymail.com/news/tech-gadgets/2026/12/22/amazon-opens-platform-to-third-party-ai-agent-for-first-time-in-deal-with-startup-instinct/248053" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="AI" data-title="2026年第四季生成式AI模型發布量創新高，單季推出228款，專用小模型成市場新趨勢" data-topic="生成式AI模型" data-source="Stocktwits（Yahoo Finance轉載，引用SemiAnalysis研究）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        生成式AI模型
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">2026年第四季生成式AI模型發布量創新高，單季推出228款，專用小模型成市場新趨勢</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">根據SemiAnalysis研究，2026年第四季全球共發布228款AI模型，較第二季61款大幅增加。共有88家企業參與，模型規模趨向小型化與專業化，顯示生成式AI競爭正從大型通用模型轉向低成本、高效率的應用部署。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Stocktwits（Yahoo Finance轉載，引用SemiAnalysis研究）">🏷️ Stocktwits（Yahoo Finance轉載，引用SemiAnalysis研究）</span>
+                    <a href="https://finance.yahoo.com/technology/ai/articles/three-ai-models-were-reportedly-070520663.html" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="AI" data-title="螞蟻集團開源新一代多模態AI模型 Ling-3.3-flash，支援百萬Token上下文，推理效率提升2.75倍" data-topic="多模態AI" data-source="螞蟻集團（Ant Group）／Business Wire官方新聞稿">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        多模態AI
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-26</span>
+                    </span>
+                </div>
+                <h4 class="card-title">螞蟻集團開源新一代多模態AI模型 Ling-3.3-flash，支援百萬Token上下文，推理效率提升2.75倍</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">螞蟻集團發布Ling-3.3-flash，支援文字、圖片與影片輸入，具備百萬Token上下文。官方測試顯示，綜合智能指數由30升至41分，特定長文本任務吞吐量最高達前代2.75倍，並以MIT授權開源。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="螞蟻集團（Ant Group）／Business Wire官方新聞稿">🏷️ 螞蟻集團（Ant Group）／Business Wire官方新聞稿</span>
+                    <a href="https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="AI" data-title="MiniMax以AI設計55奈米推論加速電路，宣稱特定運算能效最高達NVIDIA GPU的7.86倍" data-topic="AI推論技術" data-source="XenoSpectrum">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        AI推論技術
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">MiniMax以AI設計55奈米推論加速電路，宣稱特定運算能效最高達NVIDIA GPU的7.86倍</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">MiniMax運用M4模型設計55奈米AI推論電路，並完成FPGA驗證。據開發團隊估算，特定稀疏注意力運算能效最高達NVIDIA GPU的7.86倍，但仍屬設計階段數據，尚未經實體晶片驗證。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="XenoSpectrum">🏷️ XenoSpectrum</span>
+                    <a href="https://xenospectrum.com/en/minimax-m4-msa-accelerator-fpga/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="AI" data-title="AI資料中心擴張重塑美國電網，2027年預計有34GW新建容量進入施工階段" data-topic="AI資料中心" data-source="Inspenet（引用Reuters及Cleanview資料）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        AI資料中心
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-27</span>
+                    </span>
+                </div>
+                <h4 class="card-title">AI資料中心擴張重塑美國電網，2027年預計有34GW新建容量進入施工階段</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">AI資料中心快速擴張，推升美國電力需求。Cleanview預估2027年約有34GW資料中心容量處於施工階段，Amazon、Google、Meta與Microsoft合計占全美資料中心現有及規劃容量約43%。電網供電、變電站與輸電建設成為擴張關鍵。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Inspenet（引用Reuters及Cleanview資料）">🏷️ Inspenet（引用Reuters及Cleanview資料）</span>
+                    <a href="https://inspenet.com/en/news/ai-driven-electricity-demand/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="AI" data-title="企業AI邁向產業專用化，具備專業知識與業務流程整合能力成競爭關鍵" data-topic="企業AI應用" data-source="The Week（作者Iesh Dixit，Powerplay共同創辦人暨執行長）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        企業AI應用
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">企業AI邁向產業專用化，具備專業知識與業務流程整合能力成競爭關鍵</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">企業AI正從通用模型轉向產業專用系統。最新分析指出，整合產業知識、內部規範及業務流程的AI，比單純提供問答功能更具實用價值。未來競爭重點將是AI能否自主完成任務、接受人工審核並持續優化企業營運。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="The Week（作者Iesh Dixit，Powerplay共同創辦人暨執行長）">🏷️ The Week（作者Iesh Dixit，Powerplay共同創辦人暨執行長）</span>
+                    <a href="https://www.theweek.in/news/sci-tech/2026/12/28/why-industry-specific-ai-will-outperform-generic-ai-in-the-next-phase-of-enterprise-adoption.html" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="AI" data-title="DEEPX發表2奈米邊緣AI晶片DX-M2，僅需5W功耗即可提供80 TOPS算力" data-topic="邊緣AI" data-source="Electronics For You">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        邊緣AI
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">DEEPX發表2奈米邊緣AI晶片DX-M2，僅需5W功耗即可提供80 TOPS算力</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">DEEPX公布新一代DX-M2邊緣AI處理器，採三星2奈米製程，宣稱以5W功耗提供80 TOPS算力，支援超過100億參數模型在裝置端運行，鎖定機器人、無人機與工廠自動化。預計2027年第二季提供樣品。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Electronics For You">🏷️ Electronics For You</span>
+                    <a href="https://www.electronicsforu.com/special/ai-chip-brings-generative-ai-to-robots-and-drones" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="AI" data-title="實體AI加速進軍造船業，美日韓推動智慧機器人焊接與自動化生產" data-topic="實體AI與機器人" data-source="The Economy">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        實體AI與機器人
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">實體AI加速進軍造船業，美日韓推動智慧機器人焊接與自動化生產</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">全球造船業加速導入實體AI。美國HII完成AI鋼材表面處理機器人現場驗證，義大利Fincantieri規劃測試人形焊接機器人。韓國造船廠亦擴大AI焊接應用，顯示產業正從技術展示邁向實際生產。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="The Economy">🏷️ The Economy</span>
+                    <a href="https://economy.ac/news/2026/12/202612301046" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="AI" data-title="AI網路攻擊威脅升高，G20呼籲強化全球資安治理與跨國防禦合作" data-topic="AI資安與治理" data-source="The Nation（Pakistan）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        AI資安與治理
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-27</span>
+                    </span>
+                </div>
+                <h4 class="card-title">AI網路攻擊威脅升高，G20呼籲強化全球資安治理與跨國防禦合作</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">AI驅動的網路攻擊正威脅金融機構與關鍵基礎設施。G20宣言強調新興科技資安風險，專家呼籲建立跨國執法機制、強化AI安全監管及威脅情報共享，以降低自動化攻擊對全球金融穩定的衝擊。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="The Nation（Pakistan）">🏷️ The Nation（Pakistan）</span>
+                    <a href="https://www.nation.com.pk/27-Dec-2026/ai-powered-cyber-threats-outpace-international-cybersecurity-safeguards" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="AI" data-title="開放權重AI模型崛起，2026年底使用量大增，但商業授權限制引發關注" data-topic="開源AI生態" data-source="Trending Topics">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #38bdf816; color: #38bdf8; border-color: #38bdf840;">
+                        開源AI生態
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">開放權重AI模型崛起，2026年底使用量大增，但商業授權限制引發關注</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">開放權重AI模型快速普及，OpenRouter平台使用占比升至78%。然而Mistral、Meta及Moonshot等業者仍設有商業授權門檻，訓練資料與程式碼也未完全公開，凸顯「開放權重」與真正「開源AI」的差異。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Trending Topics">🏷️ Trending Topics</span>
+                    <a href="https://www.trendingtopics.eu/open-weight-vs-open-source-freemium/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+                </div>
+            </div>
+        </section>
+        
+        <section class="category-section" id="section-B" data-category="New technology">
+            <div class="section-header" onclick="toggleSection('B')">
+                <div class="section-header-left">
+                    <div class="section-icon-box" style="background: #818cf818; color: #818cf8; border-color: #818cf840;">
+                        💻
+                    </div>
+                    <div>
+                        <h3 class="section-title">New technology動態</h3>
+                        <span class="section-subtitle">SECTOR INTELLIGENCE · 深度即時追蹤</span>
+                    </div>
+                    <span class="section-count-badge" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        10 則焦點
+                    </span>
+                </div>
+                <div class="section-header-right">
+                    <span class="toggle-arrow" id="arrow-B">▼</span>
+                </div>
+            </div>
+            
+            <div class="section-bottom-line-bar">
+                <span class="bottom-line-tag" style="color: #818cf8;">📌 一句話結論</span>
+                <span class="bottom-line-text">台積電A14製程、矽光子CPO、2奈米邊緣AI及6G技術持續推進，機器人與自動駕駛加速驗證，但全固態電池量產仍面臨技術瓶頸。</span>
+            </div>
+        
+            <div class="section-body" id="body-B">
+                <div class="news-grid">
+                    
+            <div class="news-card" data-category="New technology" data-title="美國橡樹嶺國家實驗室開發Q-IRIS，實現量子與傳統運算協同排程" data-topic="量子運算" data-source="Tech Xplore（橡樹嶺國家實驗室 ORNL）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        量子運算
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-24</span>
+                    </span>
+                </div>
+                <h4 class="card-title">美國橡樹嶺國家實驗室開發Q-IRIS，實現量子與傳統運算協同排程</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">美國橡樹嶺國家實驗室推出Q-IRIS框架，整合量子與傳統運算任務排程。研究團隊將4量子位元電路拆分，透過64個CPU核心非同步執行並成功驗證結果，為未來量子電腦與超級電腦協同運算奠定基礎。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Tech Xplore（橡樹嶺國家實驗室 ORNL）">🏷️ Tech Xplore（橡樹嶺國家實驗室 ORNL）</span>
+                    <a href="https://techxplore.com/news/2026-12-software-quantum-classical-tasks-workflow.html" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="New technology" data-title="中國人形機器人量產加速，2026年產量預估突破10萬台、全球出貨占比逾九成" data-topic="人形機器人" data-source="Mint（引用中國CCID及CCTV資料）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        人形機器人
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">中國人形機器人量產加速，2026年產量預估突破10萬台、全球出貨占比逾九成</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">中國信通產業發展研究機構CCID預估，2026年中國人形機器人產量將突破10萬台，全球出貨占比逾90%。上半年已生產超過4萬台，業者加速推動工業應用，並規劃2028年前建立100項產業標準。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Mint（引用中國CCID及CCTV資料）">🏷️ Mint（引用中國CCID及CCTV資料）</span>
+                    <a href="https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="New technology" data-title="特斯拉正式啟動台灣自動駕駛道路測試，涵蓋40項情境、至少5,600公里驗證" data-topic="自動駕駛技術" data-source="Seoul Economic Daily（首爾經濟日報）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        自動駕駛技術
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">特斯拉正式啟動台灣自動駕駛道路測試，涵蓋40項情境、至少5,600公里驗證</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">台灣交通部核准特斯拉自動駕駛輔助系統TAD道路測試，12月28日正式啟動。測試涵蓋高速公路、市區及山路，共40項情境、至少5,600公里，預計2027年第一季完成測試，再申請正式導入。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Seoul Economic Daily（首爾經濟日報）">🏷️ Seoul Economic Daily（首爾經濟日報）</span>
+                    <a href="https://en.sedaily.com/world/2026/12/28/tesla-begins-self-driving-road-tests-in-taiwan-from-dec-28" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="New technology" data-title="Google與三星Android XR智慧眼鏡正式上市，Gemini AI整合即時翻譯、視覺辨識與免持操作" data-topic="智慧眼鏡與XR" data-source="NokiaPowerUser">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        智慧眼鏡與XR
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-27</span>
+                    </span>
+                </div>
+                <h4 class="card-title">Google與三星Android XR智慧眼鏡正式上市，Gemini AI整合即時翻譯、視覺辨識與免持操作</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">Google與三星攜手推出Android XR智慧眼鏡，結合Gemini AI，支援即時翻譯、導航、視覺辨識及語音操作。產品採12MP相機、約41克輕量設計，續航最長9小時，售價449美元起，推動AI智慧眼鏡進入日常應用。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="NokiaPowerUser">🏷️ NokiaPowerUser</span>
+                    <a href="https://nokiapoweruser.com/google-android-xr-intelligent-eyewear-gemini-features-price-specs/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="New technology" data-title="台積電揭露1.4奈米A14先進製程技術，功耗降低30%、晶片密度提升20%" data-topic="先進半導體製程" data-source="Electronics Weekly">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        先進半導體製程
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-22</span>
+                    </span>
+                </div>
+                <h4 class="card-title">台積電揭露1.4奈米A14先進製程技術，功耗降低30%、晶片密度提升20%</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">台積電公布A14製程技術，採第二代GAA奈米片電晶體與NanoFlex Pro架構。相較N2製程，效能提升10%至15%、功耗降低25%至30%，晶片密度增加約20%，預計2028年量產。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Electronics Weekly">🏷️ Electronics Weekly</span>
+                    <a href="https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="New technology" data-title="台灣矽光子國家隊成軍！經濟部攜手20家企業布局CPO，目標2031年全球市占率達50%" data-topic="矽光子與CPO" data-source="鉅亨網（經濟部產業技術司）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        矽光子與CPO
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">台灣矽光子國家隊成軍！經濟部攜手20家企業布局CPO，目標2031年全球市占率達50%</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">經濟部攜手聯發科、上詮等20家企業推動矽光子與CPO技術，已開發3.2 Tbps光電模組，並投入2億元建置驗測實驗室，將測試時間由3週縮短至1週。目標2029年完成12.8 Tbps模組，搶攻AI高速光互連市場。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="鉅亨網（經濟部產業技術司）">🏷️ 鉅亨網（經濟部產業技術司）</span>
+                    <a href="https://news.cnyes.com/news/id/6706722" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="New technology" data-title="廣汽集團全固態電池突破60Ah量產試製，但循環壽命與一致性仍待改善" data-topic="次世代電池技術" data-source="DriveAgent News（引用CarNewsChina及廣汽集團資訊）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        次世代電池技術
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-26</span>
+                    </span>
+                </div>
+                <h4 class="card-title">廣汽集團全固態電池突破60Ah量產試製，但循環壽命與一致性仍待改善</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">廣汽集團宣布已實現超過60Ah全固態軟包電池連續試製，但循環壽命及電芯一致性尚未達車用量產標準，因此取消原訂2026年底的小批量裝車測試目標，凸顯固態電池商業化仍面臨技術挑戰。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="DriveAgent News（引用CarNewsChina及廣汽集團資訊）">🏷️ DriveAgent News（引用CarNewsChina及廣汽集團資訊）</span>
+                    <a href="https://driveagent.news/news/gac-hits-60ah-solid-state-cells-but-drops-late-2026-vehicle-trial-target-960316b2" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="New technology" data-title="中國吉利低軌衛星星座完成72顆部署，正式具備全球衛星物聯網通訊能力" data-topic="衛星通訊與低軌衛星" data-source="央視網（CCTV）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        衛星通訊與低軌衛星
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-27</span>
+                    </span>
+                </div>
+                <h4 class="card-title">中國吉利低軌衛星星座完成72顆部署，正式具備全球衛星物聯網通訊能力</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">吉利旗下時空道宇於12月27日成功發射12顆低軌衛星，完成首期72顆衛星組網。官方宣稱可覆蓋南北極以外全球地區，每日支援4.5億次通訊、最多2,000萬用戶，應用於車聯網、海事及工業監測，下一階段規劃擴增264顆衛星。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="央視網（CCTV）">🏷️ 央視網（CCTV）</span>
+                    <a href="https://news.cctv.com/2026/12/27/ARTI7j7l2YfxBHEEJvaWK2vJ261227.shtml" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="New technology" data-title="西門子攜手NVIDIA升級數位孿生平台，導入即時AI模擬，工廠模型維護工作量可望降低50%" data-topic="數位孿生技術" data-source="Siemens Digital Industries Software（西門子官方技術部落格）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        數位孿生技術
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-23</span>
+                    </span>
+                </div>
+                <h4 class="card-title">西門子攜手NVIDIA升級數位孿生平台，導入即時AI模擬，工廠模型維護工作量可望降低50%</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">西門子展示第二代Digital Twin Composer，整合NVIDIA Omniverse、即時IoT數據與AI模擬，讓工廠數位孿生從靜態模型轉為動態決策平台。官方指出，新技術有望降低50%模型維護工作量，並加速生產規劃與虛擬驗證。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Siemens Digital Industries Software（西門子官方技術部落格）">🏷️ Siemens Digital Industries Software（西門子官方技術部落格）</span>
+                    <a href="https://blogs.sw.siemens.com/tecnomatix/digital-twin-composer-powering-the-future-of-industrial-metaverse-as-featured-at-nvidia-gtc-berlin-2026/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="New technology" data-title="IEEE揭曉AI原生6G技術藍圖，鎖定2029年標準定案與低功耗全像天線" data-topic="Wi-Fi 8與6G通訊" data-source="TechNews 科技新報（拓墣產業研究院）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #818cf816; color: #818cf8; border-color: #818cf840;">
+                        Wi-Fi 8與6G通訊
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">IEEE揭曉AI原生6G技術藍圖，鎖定2029年標準定案與低功耗全像天線</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">IEEE GLOBECOM 2026聚焦AI原生6G、語意通訊及可重構全像表面（RHS）技術。6G標準預計2029年3月凍結，透過新型天線架構降低射頻功耗與硬體成本，並提升6至8GHz頻段的通訊效率，為未來商用部署奠定基礎。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="TechNews 科技新報（拓墣產業研究院）">🏷️ TechNews 科技新報（拓墣產業研究院）</span>
+                    <a href="https://technews.tw/2026/12/28/ieee-globecom-2026-ai-native-6g-cloud-services/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+                </div>
+            </div>
+        </section>
+        
+        <section class="category-section" id="section-C" data-category="投資市場">
+            <div class="section-header" onclick="toggleSection('C')">
+                <div class="section-header-left">
+                    <div class="section-icon-box" style="background: #34d39918; color: #34d399; border-color: #34d39940;">
+                        📈
+                    </div>
+                    <div>
+                        <h3 class="section-title">投資市場動態</h3>
+                        <span class="section-subtitle">SECTOR INTELLIGENCE · 深度即時追蹤</span>
+                    </div>
+                    <span class="section-count-badge" style="background: #34d39916; color: #34d399; border-color: #34d39940;">
+                        8 則焦點
+                    </span>
+                </div>
+                <div class="section-header-right">
+                    <span class="toggle-arrow" id="arrow-C">▼</span>
+                </div>
+            </div>
+            
+            <div class="section-bottom-line-bar">
+                <span class="bottom-line-tag" style="color: #34d399;">📌 一句話結論</span>
+                <span class="bottom-line-text">全球市場受聯準會升息預期、美元走強及地緣政治風險影響，股市、黃金與加密貨幣承壓，美債殖利率維持高檔。</span>
+            </div>
+        
+            <div class="section-body" id="body-C">
+                <div class="news-grid">
+                    
+            <div class="news-card" data-category="投資市場" data-title="全球股市年底承壓！美國對中晶片出口限制與地緣政治風險升溫，亞股普遍下跌" data-topic="全球主要股市指數" data-source="Reuters（路透社）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #34d39916; color: #34d399; border-color: #34d39940;">
+                        全球主要股市指數
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">全球股市年底承壓！美國對中晶片出口限制與地緣政治風險升溫，亞股普遍下跌</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">12月28日全球股市走弱，MSCI全球指數跌0.2%，那斯達克100期貨跌1%，標普500期貨跌0.5%。美國對中AI晶片出口限制及地緣政治緊張壓抑市場情緒，歐洲STOXX 600則小漲0.1%。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Reuters（路透社）">🏷️ Reuters（路透社）</span>
+                    <a href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="投資市場" data-title="全球央行利率政策分化！市場預期美國聯準會2027年1月再升息1碼" data-topic="全球央行利率政策" data-source="新華財經（中國金融信息網）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #34d39916; color: #34d399; border-color: #34d39940;">
+                        全球央行利率政策
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">全球央行利率政策分化！市場預期美國聯準會2027年1月再升息1碼</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">華爾街主要機構預期聯準會2027年1月升息25個基點，市場估計機率約85%。歐洲央行可能暫停升息，日本央行面臨通膨壓力，澳洲維持4.85%利率，中國則延續適度寬鬆政策，全球貨幣政策分化加劇。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="新華財經（中國金融信息網）">🏷️ 新華財經（中國金融信息網）</span>
+                    <a href="https://www.cnfin.com/hs-lb/detail/20261228/4514546_1.html" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="投資市場" data-title="美元指數升至106.4，全年漲幅達8.3%，有望創2022年以來最佳表現" data-topic="美元指數" data-source="Reuters（路透社）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #34d39916; color: #34d399; border-color: #34d39940;">
+                        美元指數
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">美元指數升至106.4，全年漲幅達8.3%，有望創2022年以來最佳表現</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">美元指數12月28日上漲0.25%至106.4，全年累計漲幅達8.3%。市場預期聯準會2027年1月升息機率達85%，加上美中晶片出口限制與地緣政治風險升溫，推動避險資金流入美元，日圓則貶至162.81兌1美元。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Reuters（路透社）">🏷️ Reuters（路透社）</span>
+                    <a href="https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="投資市場" data-title="黃金跌破3,600美元！聯準會升息預期與美元走強壓抑金價，白銀同步下挫" data-topic="黃金與貴金屬" data-source="Reuters（路透社）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #34d39916; color: #34d399; border-color: #34d39940;">
+                        黃金與貴金屬
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">黃金跌破3,600美元！聯準會升息預期與美元走強壓抑金價，白銀同步下挫</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">12月28日現貨黃金下跌1.1%至每盎司3,598.22美元，白銀跌1.8%至41.69美元。市場預期聯準會2027年1月升息機率達85%，美元走強與高利率壓抑貴金屬需求。金價較年初歷史高點已回落逾35%。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Reuters（路透社）">🏷️ Reuters（路透社）</span>
+                    <a href="https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="投資市場" data-title="美伊談判曙光與荷姆茲海峽油輪遇襲交錯，布蘭特原油維持每桶90美元附近震盪" data-topic="原油與能源價格" data-source="Reuters（路透社）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #34d39916; color: #34d399; border-color: #34d39940;">
+                        原油與能源價格
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">美伊談判曙光與荷姆茲海峽油輪遇襲交錯，布蘭特原油維持每桶90美元附近震盪</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">12月28日布蘭特原油報每桶90.59美元，跌0.2%；WTI報80.97美元。美國提議與伊朗直接談判，壓抑油價，但荷姆茲海峽附近油輪接連遇襲，支撐市場風險溢價。美國庫存增加及2027年供應過剩預期亦限制漲幅。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Reuters（路透社）">🏷️ Reuters（路透社）</span>
+                    <a href="https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="投資市場" data-title="美國10年期公債殖利率維持5%以上，全年升幅恐創2022年以來最大" data-topic="美國公債殖利率" data-source="CNBC">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #34d39916; color: #34d399; border-color: #34d39940;">
+                        美國公債殖利率
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">美國10年期公債殖利率維持5%以上，全年升幅恐創2022年以來最大</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">12月28日美國10年期公債殖利率小跌至5.0175%，2年期降至4.8449%，30年期持平於5.4277%。聯準會暗示2027年可能再升息至少兩次，市場預期1月升息機率約87%。投資人關注本週公債標售及聯準會會議紀錄。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="CNBC">🏷️ CNBC</span>
+                    <a href="https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="投資市場" data-title="全球通膨持續分化！美國3.7%、歐元區3.7%，澳洲升至4.9%，中國僅0.6%" data-topic="全球通膨數據" data-source="經濟通（etnet）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #34d39916; color: #34d399; border-color: #34d39940;">
+                        全球通膨數據
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">全球通膨持續分化！美國3.7%、歐元區3.7%，澳洲升至4.9%，中國僅0.6%</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">最新全球通膨數據顯示，美國與歐元區11月CPI年增率均為3.7%，英國3.6%、加拿大2.4%、台灣2.53%；澳洲10月達4.9%，中國11月僅0.6%。各國物價壓力差異明顯，持續影響央行利率政策與全球資金流向。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="經濟通（etnet）">🏷️ 經濟通（etnet）</span>
+                    <a href="https://www.etnet.com.hk/www/tc/funds/statdata_detail.php?newsid=20261228615" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="投資市場" data-title="比特幣跌破4.8萬美元！Mt. Gox轉移16.6億美元BTC，全球加密貨幣市場下跌約2%" data-topic="加密貨幣市場" data-source="The Crypto Times">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #34d39916; color: #34d399; border-color: #34d39940;">
+                        加密貨幣市場
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">比特幣跌破4.8萬美元！Mt. Gox轉移16.6億美元BTC，全球加密貨幣市場下跌約2%</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">12月28日加密貨幣總市值下跌約2%至1.82兆美元，比特幣跌至4.8萬美元附近，以太幣下跌約3.2%。Mt. Gox相關錢包轉移34,358枚BTC，價值約16.6億美元，疊加地緣政治風險與市場極度恐懼情緒，壓抑幣價表現。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="The Crypto Times">🏷️ The Crypto Times</span>
+                    <a href="https://www.cryptotimes.io/2026/12/28/altcoins-lead-crypto-market-drop-as-us-strikes-cuba-mt-gox-moves-1-66b/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+                </div>
+            </div>
+        </section>
+        
+        <section class="category-section" id="section-D" data-category="台灣股市">
+            <div class="section-header" onclick="toggleSection('D')">
+                <div class="section-header-left">
+                    <div class="section-icon-box" style="background: #f472b618; color: #f472b6; border-color: #f472b640;">
+                        ⚡
+                    </div>
+                    <div>
+                        <h3 class="section-title">台灣股市動態</h3>
+                        <span class="section-subtitle">SECTOR INTELLIGENCE · 深度即時追蹤</span>
+                    </div>
+                    <span class="section-count-badge" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        10 則焦點
+                    </span>
+                </div>
+                <div class="section-header-right">
+                    <span class="toggle-arrow" id="arrow-D">▼</span>
+                </div>
+            </div>
+            
+            <div class="section-bottom-line-bar">
+                <span class="bottom-line-tag" style="color: #f472b6;">📌 一句話結論</span>
+                <span class="bottom-line-text">加權指數收37,870.34點、下跌169.68點，三大法人逆勢買超26.31億元；AI載板與算力服務具成長機會，記憶體及Notebook供應鏈則面臨需求與庫存壓力。</span>
+            </div>
+        
+            <div class="section-body" id="body-D">
+                <div class="news-grid">
+                    
+            <div class="news-card" data-category="台灣股市" data-title="台股劇烈震盪逾千點！加權指數跌破38,000點，成交值創今年次低量" data-topic="台股加權指數" data-source="中央社（CNA）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        台股加權指數
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">台股劇烈震盪逾千點！加權指數跌破38,000點，成交值創今年次低量</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">12月28日台股加權指數收37,870.34點，下跌169.68點、跌幅0.45%，盤中震盪逾千點。成交值縮至5,283.6億元，創今年次低量。台積電收平盤2,120元，金融類股下跌1.49%，美國晶片出口管制及中國可能反制成市場焦點。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="中央社（CNA）">🏷️ 中央社（CNA）</span>
+                    <a href="https://www.cna.com.tw/news/afe/202612280127.aspx" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="台灣股市" data-title="台股下跌169點，三大法人逆勢買超26.31億元，外資與投信同步站買方" data-topic="三大法人買賣超" data-source="中央社（CNA）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        三大法人買賣超
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">台股下跌169點，三大法人逆勢買超26.31億元，外資與投信同步站買方</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">12月28日台股收37,870.34點，下跌169.68點。三大法人合計買超26.31億元，其中外資買超14.66億元、投信買超17.92億元，自營商賣超6.27億元，顯示法人資金仍有逢低布局跡象。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="中央社（CNA）">🏷️ 中央社（CNA）</span>
+                    <a href="https://www.cna.com.tw/news/afe/202612280163.aspx" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="台灣股市" data-title="外資買超台股14.66億元！金融股成資金焦點，中信金獲買超7.58萬張居冠" data-topic="外資買賣超" data-source="中央社（CNA）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        外資買賣超
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">外資買超台股14.66億元！金融股成資金焦點，中信金獲買超7.58萬張居冠</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">12月28日台股下跌169.68點，外資逆勢買超14.66億元。中信金獲買超75,843張居冠，華南金、長榮航緊追在後；賣超則以台新新光金27,094張最多，顯示外資資金集中於金融股換手。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="中央社（CNA）">🏷️ 中央社（CNA）</span>
+                    <a href="https://www.cna.com.tw/news/afe/202612280194.aspx" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="台灣股市" data-title="台積電守住2,120元平盤！半導體權值股走勢分歧，聯發科與日月光投控收跌" data-topic="台積電與半導體權值股" data-source="中央社（CNA）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        台積電與半導體權值股
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">台積電守住2,120元平盤！半導體權值股走勢分歧，聯發科與日月光投控收跌</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">12月28日台股劇烈震盪逾千點，終場下跌169.68點。台積電收2,120元平盤，聯發科下跌40元、日月光投控下跌10元，鴻海跌2元，台達電逆勢上漲10元，電子類股指數下跌0.23%。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="中央社（CNA）">🏷️ 中央社（CNA）</span>
+                    <a href="https://www.cna.com.tw/news/afe/202612280108.aspx" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="台灣股市" data-title="台灣AI伺服器大廠轉型！鴻海、緯創、技嘉跨足AI算力租賃，搶攻新成長商機" data-topic="AI伺服器供應鏈" data-source="工商時報">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        AI伺服器供應鏈
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">台灣AI伺服器大廠轉型！鴻海、緯創、技嘉跨足AI算力租賃，搶攻新成長商機</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">鴻海、緯創及技嘉加速自建AI算力中心，從伺服器硬體製造延伸至算力租賃、企業AI及主權AI服務。隨全球AI基礎建設擴張，台廠積極轉型，尋求硬體銷售以外的新營收來源。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="工商時報">🏷️ 工商時報</span>
+                    <a href="https://www.chinatimes.com/newspapers/20261228000183-260202" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="台灣股市" data-title="筆電ODM供應鏈面臨庫存壓力！PC廠開始轉售DRAM，2027年採購計畫下修" data-topic="Notebook與ODM產業" data-source="TechNews 科技新報（引用TrendForce研究）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        Notebook與ODM產業
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">筆電ODM供應鏈面臨庫存壓力！PC廠開始轉售DRAM，2027年採購計畫下修</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">TrendForce指出，筆電需求疲弱與記憶體漲價導致PC廠庫存攀升，部分業者開始轉售DRAM，並下修2027年生產及採購計畫。伺服器DDR5模組現貨價較高點下跌約38%，顯示供應鏈庫存與需求明顯分化。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="TechNews 科技新報（引用TrendForce研究）">🏷️ TechNews 科技新報（引用TrendForce研究）</span>
+                    <a href="https://technews.tw/2026/12/28/pc-and-server-vendors-offload-memory-inventory/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="台灣股市" data-title="記憶體價格反轉警訊！NAND Flash現貨價重挫59%，法人示警南亞科、華邦電獲利高峰恐已過" data-topic="記憶體產業" data-source="旺得富理財網（引用TrendForce及本土法人分析）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        記憶體產業
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">記憶體價格反轉警訊！NAND Flash現貨價重挫59%，法人示警南亞科、華邦電獲利高峰恐已過</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">TrendForce數據顯示，NAND Flash現貨價自高點下跌59%，DDR4與DDR5亦同步走弱。法人預期2027年首季NAND合約價可能轉跌，南亞科、華邦電毛利率面臨壓力，威剛、創見等模組廠亦須留意庫存跌價風險。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="旺得富理財網（引用TrendForce及本土法人分析）">🏷️ 旺得富理財網（引用TrendForce及本土法人分析）</span>
+                    <a href="https://wantrich.chinatimes.com/news/20261228900076-420101" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="台灣股市" data-title="AI需求引爆PCB材料缺口！2027年ABF載板供需缺口恐達25%，台光電、欣興等台廠迎擴產商機" data-topic="PCB與載板產業" data-source="TechNews 科技新報（引用國泰證期研究部報告）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        PCB與載板產業
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">AI需求引爆PCB材料缺口！2027年ABF載板供需缺口恐達25%，台光電、欣興等台廠迎擴產商機</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">國泰證期預估，2027年高階ABF載板供需缺口將擴大至25%，2028年達36%。AI伺服器與1.6T高速交換器推升高階CCL需求，台光電、台燿及聯茂積極擴產，欣興亦受惠GPU與ASIC載板需求。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="TechNews 科技新報（引用國泰證期研究部報告）">🏷️ TechNews 科技新報（引用國泰證期研究部報告）</span>
+                    <a href="https://finance.technews.tw/2026/12/28/supply-demand-gap-for-substrates/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="台灣股市" data-title="台股震盪ETF人氣逆勢飆升！0050交易人數增74%，00878暴增121%躍居前三名" data-topic="高股息與市值型ETF" data-source="NOWnews 今日新聞（引用永豐金證券統計）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        高股息與市值型ETF
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">台股震盪ETF人氣逆勢飆升！0050交易人數增74%，00878暴增121%躍居前三名</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">永豐金證券最新統計顯示，11月元大台灣50（0050）交易人數月增74%，蟬聯熱門ETF冠軍；國泰永續高股息（00878）更暴增121%，排名由第18名升至第3名，顯示市值型與高股息ETF持續吸引投資人關注。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="NOWnews 今日新聞（引用永豐金證券統計）">🏷️ NOWnews 今日新聞（引用永豐金證券統計）</span>
+                    <a href="https://news.pchome.com.tw/finance/nownews/20261228/index-79842592150099207003.html" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="台灣股市" data-title="台股企業獲利展望樂觀！法人預估2027年獲利成長32%，但維持中立評等" data-topic="上市櫃公司營收與財報" data-source="Yahoo奇摩新聞">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #f472b616; color: #f472b6; border-color: #f472b640;">
+                        上市櫃公司營收與財報
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-23</span>
+                    </span>
+                </div>
+                <h4 class="card-title">台股企業獲利展望樂觀！法人預估2027年獲利成長32%，但維持中立評等</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">法人預估2027年台股企業獲利可望成長32%，反映市場對企業基本面的正面期待。不過，考量股市波動與評價風險，專家仍維持中立看法，建議以股六債四配置分散風險。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Yahoo奇摩新聞">🏷️ Yahoo奇摩新聞</span>
+                    <a href="https://tw.news.yahoo.com/台股明年獲利估增32-專家卻只給中立-建議-股六債四-布局-093654815.html" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+                </div>
+            </div>
+        </section>
+        
+        <section class="category-section" id="section-E" data-category="美國股市">
+            <div class="section-header" onclick="toggleSection('E')">
+                <div class="section-header-left">
+                    <div class="section-icon-box" style="background: #fbbf2418; color: #fbbf24; border-color: #fbbf2440;">
+                        🌱
+                    </div>
+                    <div>
+                        <h3 class="section-title">美國股市動態</h3>
+                        <span class="section-subtitle">SECTOR INTELLIGENCE · 深度即時追蹤</span>
+                    </div>
+                    <span class="section-count-badge" style="background: #fbbf2416; color: #fbbf24; border-color: #fbbf2440;">
+                        8 則焦點
+                    </span>
+                </div>
+                <div class="section-header-right">
+                    <span class="toggle-arrow" id="arrow-E">▼</span>
+                </div>
+            </div>
+            
+            <div class="section-bottom-line-bar">
+                <span class="bottom-line-tag" style="color: #fbbf24;">📌 一句話結論</span>
+                <span class="bottom-line-text">AI雲端巨頭持續吸引市場關注，但晶片出口管制、NVIDIA目標價下修及高利率環境增加科技股估值壓力，企業獲利成長與股價表現出現落差。</span>
+            </div>
+        
+            <div class="section-body" id="body-E">
+                <div class="news-grid">
+                    
+            <div class="news-card" data-category="美國股市" data-title="美股三大指數同步收紅！道瓊大漲433點突破5萬點，費城半導體指數逆勢下跌0.9%" data-topic="美股四大指數" data-source="MoneyDJ理財網">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #fbbf2416; color: #fbbf24; border-color: #fbbf2440;">
+                        美股四大指數
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">美股三大指數同步收紅！道瓊大漲433點突破5萬點，費城半導體指數逆勢下跌0.9%</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">美股12月24日收盤，道瓊漲0.86%至50,539點，標普500漲0.71%，那斯達克漲0.63%，費半逆勢跌0.90%。美中延長貿易休兵提振市場，但AI晶片出口管制疑慮持續壓抑半導體股。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="MoneyDJ理財網">🏷️ MoneyDJ理財網</span>
+                    <a href="https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=fc3650d8-d43f-41c7-b1d0-c0ac8616669d" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="美國股市" data-title="美股科技七巨頭光環褪色！華爾街轉向AI雲端巨頭，亞馬遜、微軟與Alphabet成2027年焦點" data-topic="美國科技七巨頭" data-source="TechNews 科技新報（引用華爾街日報）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #fbbf2416; color: #fbbf24; border-color: #fbbf2440;">
+                        美國科技七巨頭
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">美股科技七巨頭光環褪色！華爾街轉向AI雲端巨頭，亞馬遜、微軟與Alphabet成2027年焦點</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">華爾街投資策略轉向AI超大規模雲端業者，包括亞馬遜、微軟、Alphabet及Meta。高盛預估2027年相關資本支出將超過1.4兆美元，年增58%。分析師認為，雲端巨頭具備穩健核心業務及調整AI投資的彈性。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="TechNews 科技新報（引用華爾街日報）">🏷️ TechNews 科技新報（引用華爾街日報）</span>
+                    <a href="https://finance.technews.tw/2026/12/28/wall-street-crowns-ai-giants-as-techs-2027-champs/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="美國股市" data-title="美國AI晶片出口管制升級！NVIDIA、AMD等半導體股盤前承壓" data-topic="NVIDIA與AI晶片股" data-source="Crypto Briefing">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #fbbf2416; color: #fbbf24; border-color: #fbbf2440;">
+                        NVIDIA與AI晶片股
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">美國AI晶片出口管制升級！NVIDIA、AMD等半導體股盤前承壓</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">美國推動新一輪AI晶片出口限制，市場擔憂NVIDIA、AMD及Intel對中國的銷售受影響，相關晶片股盤前走弱。政策不確定性升高，也使AI半導體產業面臨營收與供應鏈風險。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="Crypto Briefing">🏷️ Crypto Briefing</span>
+                    <a href="https://cryptobriefing.com/us-chip-stocks-fall-ai-chip-export-bill/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="美國股市" data-title="AI資料分析雙雄競爭升溫！Datadog獲利領先Snowflake，2027年投資焦點轉向成長與估值" data-topic="AI軟體與資料分析公司" data-source="The Motley Fool">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #fbbf2416; color: #fbbf24; border-color: #fbbf2440;">
+                        AI軟體與資料分析公司
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-23</span>
+                    </span>
+                </div>
+                <h4 class="card-title">AI資料分析雙雄競爭升溫！Datadog獲利領先Snowflake，2027年投資焦點轉向成長與估值</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">Datadog近12個月營收約43億美元、年增33%，淨利約2.62億美元；Snowflake營收約60億美元、年增36%，但仍虧損約10億美元。AI需求推動兩家公司成長，獲利能力與估值成為投資關鍵。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="The Motley Fool">🏷️ The Motley Fool</span>
+                    <a href="https://www.fool.com/coverage/better-buy/2026/12/23/datadog-vs-snowflake-which-technology-stock-is-a-better-buy-for-2027/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="美國股市" data-title="特斯拉推出FSD 15.2重大更新！整合Grok AI語音控制，升級自動駕駛與停車功能" data-topic="電動車與自駕車產業" data-source="商傳媒（PChome新聞）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #fbbf2416; color: #fbbf24; border-color: #fbbf2440;">
+                        電動車與自駕車產業
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">特斯拉推出FSD 15.2重大更新！整合Grok AI語音控制，升級自動駕駛與停車功能</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">特斯拉開始向美加測試用戶推送FSD 15.2，整合Grok AI，支援語音調整導航、車速及停靠點，並新增Tap-to-Park自動停車功能。新版本限AI4硬體車款使用，駕駛仍須全程監督，展現AI駕駛輔助技術持續進化。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="商傳媒（PChome新聞）">🏷️ 商傳媒（PChome新聞）</span>
+                    <a href="https://news.pchome.com.tw/science/sunmedia/20261228/index-79843598189497329005.html" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="美國股市" data-title="美國標普500企業獲利預估成長34%！美股全年漲幅落後企業基本面" data-topic="美國企業財報" data-source="商傳媒（PChome新聞）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #fbbf2416; color: #fbbf24; border-color: #fbbf2440;">
+                        美國企業財報
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">美國標普500企業獲利預估成長34%！美股全年漲幅落後企業基本面</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">最新報導指出，2026年標普500企業獲利預估成長34%，但截至12月24日，指數全年僅上漲8.6%。高利率、通膨及地緣政治風險壓抑市場估值，企業獲利成長尚未完全反映於股價。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="商傳媒（PChome新聞）">🏷️ 商傳媒（PChome新聞）</span>
+                    <a href="https://news.pchome.com.tw/finance/sunmedia/20261228/index-79842440092094329003.html" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="美國股市" data-title="華爾街約30名分析師下修NVIDIA目標價！AI投資放緩與管理層風險引發關注" data-topic="華爾街分析師評級" data-source="The Motley Fool">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #fbbf2416; color: #fbbf24; border-color: #fbbf2440;">
+                        華爾街分析師評級
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-26</span>
+                    </span>
+                </div>
+                <h4 class="card-title">華爾街約30名分析師下修NVIDIA目標價！AI投資放緩與管理層風險引發關注</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">約30名華爾街分析師近期下修輝達目標價。Baird降評至中立，目標價由500美元降至200美元；Evercore降至151美元。不過分析師目標價中位數仍達222美元，顯示市場對長期AI需求仍抱期待。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="The Motley Fool">🏷️ The Motley Fool</span>
+                    <a href="https://www.fool.com/investing/2026/12/26/nvidia-stock-wall-street-analysts-cut-price-targets-sell/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+            <div class="news-card" data-category="美國股市" data-title="2026年美股IPO募資創歷史新高！Anthropic、SpaceX與SK海力士吸走近八成資金" data-topic="美股IPO與併購動態" data-source="商傳媒（是新聞 YesMedia）">
+                <div class="card-header">
+                    <span class="topic-tag" style="background: #fbbf2416; color: #fbbf24; border-color: #fbbf2440;">
+                        美股IPO與併購動態
+                    </span>
+                    <span class="card-meta">
+                        
+                        <span class="pub-time">2026-12-28</span>
+                    </span>
+                </div>
+                <h4 class="card-title">2026年美股IPO募資創歷史新高！Anthropic、SpaceX與SK海力士吸走近八成資金</h4>
+                <div class="summary-wrapper">
+                    <p class="card-summary clamped">2026年美股IPO募資突破2,580億美元，創歷史紀錄。Anthropic募資935億美元、SpaceX達857億美元，與SK海力士合計占近八成。然而，募資逾5,000萬美元的IPO僅98件，顯示資金高度集中於大型企業。</p>
+                    <button class="expand-btn" onclick="toggleCardExpand(this)" title="展開閱讀完整重點">展開閱讀 ▾</button>
+                </div>
+                <div class="card-footer">
+                    <span class="source-tag" title="商傳媒（是新聞 YesMedia）">🏷️ 商傳媒（是新聞 YesMedia）</span>
+                    <a href="https://www.yesmedia.com.tw/%e7%be%8e%e8%82%a1ipo%e5%8b%9f%e8%b3%87%e5%89%b52580%e5%84%84%e7%be%8e%e5%85%83%e6%96%b0%e9%ab%98-anthropic%e8%88%87spacex%e6%94%b9%e5%af%ab%e6%ad%b7%e5%8f%b2/" target="_blank" rel="noopener noreferrer" class="link-btn">開啟原文 <span class="arrow-icon">↗</span></a>
+                </div>
+            </div>
+            
+                </div>
+            </div>
+        </section>
+        
+        </div>
+
+        
+        <!-- 模組 8 & 9: 雜訊速讀 & 明日關鍵觀察指標 -->
+        <div class="bottom-intel-grid">
+            
+            <div class="bottom-intel-card">
+                <div class="bottom-intel-header" style="color: var(--accent-purple);">
+                    <span>📡 今日市場雜訊與速報 (MARKET NOISE & QUICK HITS)</span>
+                </div>
+                <div class="noise-list">
+                    
+            <div class="noise-item">
+                <span class="noise-cat">[AI]</span>
+                <a href="https://www.theweek.in/news/sci-tech/2026/12/28/why-industry-specific-ai-will-outperform-generic-ai-in-the-next-phase-of-enterprise-adoption.html" target="_blank" class="noise-title">企業AI邁向產業專用化，具備專業知識與業務流程整合能力成競爭關鍵</a>
+                <span class="noise-source">(The Week（作者Iesh Dixit，Powerplay共同創辦人暨執行長）)</span>
+            </div>
+            
+            <div class="noise-item">
+                <span class="noise-cat">[AI]</span>
+                <a href="https://www.trendingtopics.eu/open-weight-vs-open-source-freemium/" target="_blank" class="noise-title">開放權重AI模型崛起，2026年底使用量大增，但商業授權限制引發關注</a>
+                <span class="noise-source">(Trending Topics)</span>
+            </div>
+            
+            <div class="noise-item">
+                <span class="noise-cat">[台灣股市]</span>
+                <a href="https://news.pchome.com.tw/finance/nownews/20261228/index-79842592150099207003.html" target="_blank" class="noise-title">台股震盪ETF人氣逆勢飆升！0050交易人數增74%，00878暴增121%躍居前三名</a>
+                <span class="noise-source">(NOWnews 今日新聞（引用永豐金證券統計）)</span>
+            </div>
+            
+            <div class="noise-item">
+                <span class="noise-cat">[美國股市]</span>
+                <a href="https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=fc3650d8-d43f-41c7-b1d0-c0ac8616669d" target="_blank" class="noise-title">美股三大指數同步收紅！道瓊大漲433點突破5萬點，費城半導體指數逆勢下跌0.9%</a>
+                <span class="noise-source">(MoneyDJ理財網)</span>
+            </div>
+            
+            <div class="noise-item">
+                <span class="noise-cat">[美國股市]</span>
+                <a href="https://www.fool.com/coverage/better-buy/2026/12/23/datadog-vs-snowflake-which-technology-stock-is-a-better-buy-for-2027/" target="_blank" class="noise-title">AI資料分析雙雄競爭升溫！Datadog獲利領先Snowflake，2027年投資焦點轉向成長與估值</a>
+                <span class="noise-source">(The Motley Fool)</span>
+            </div>
+            
+                </div>
+            </div>
+    
+            
+        </div>
+    
+
+        <!-- 模組 10: 資料來源與金融合規免責聲明 -->
+        <footer class="footer-compliance">
+            <div class="footer-sources">
+                🌐 情報來源：各則來源與發布日期標示於卡片；AI 分析可能有誤，請以原文為準
+            </div>
+            <div class="footer-disclaimer">
+                免責聲明 (Disclaimer)：本網站與日報所提供之所有資訊僅供科技產業動態研究與個人學術參考，不構成任何形式之投資邀約、推薦、買賣建議或金融顧問意見。投資涉及風險，證券價格可升可跌，請獨立評估或諮詢專業財務顧問。
+            </div>
+        </footer>
+    </div>
+
+    <!-- 手機端專屬底部浮動導航列 -->
+    <nav class="mobile-bottom-bar">
+        <button class="bottom-nav-item" onclick="scrollToElement('bigThreeSection')">
+            <span class="bottom-nav-icon">🔥</span>
+            <span>必看Top3</span>
+        </button>
+        
+        <button class="bottom-nav-item" onclick="scrollToElement('impactSection')">
+            <span class="bottom-nav-icon">🔗</span>
+            <span>影響鏈</span>
+        </button>
+    
+        <button class="bottom-nav-item" onclick="scrollToElement('filterToolbar')">
+            <span class="bottom-nav-icon">📂</span>
+            <span>分類篩選</span>
+        </button>
+        <button class="bottom-nav-item" onclick="scrollToElement('topHeader')">
+            <span class="bottom-nav-icon">⬆️</span>
+            <span>回頂端</span>
+        </button>
+    </nav>
+
+    <!-- 前端互動與展開功能腳本 -->
+    <script>
+        // 深色 / 淺色主題切換與偏好記憶
+        function initTheme() {
+            const savedTheme = localStorage.getItem('snake_report_theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            updateThemeButtonText(savedTheme);
+        }
+        function toggleTheme() {
+            const current = document.documentElement.getAttribute('data-theme') || 'dark';
+            const next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            localStorage.setItem('snake_report_theme', next);
+            updateThemeButtonText(next);
+        }
+        function updateThemeButtonText(theme) {
+            const btn = document.getElementById('themeBtn');
+            if (btn) {
+                btn.innerText = theme === 'dark' ? '☀️ 淺色模式' : '🌙 深色模式';
+            }
+        }
+        initTheme();
+
+        // 單卡片摘要展開 / 收合
+        function toggleCardExpand(btn) {
+            const wrapper = btn.closest('.summary-wrapper');
+            if (!wrapper) return;
+            const summary = wrapper.querySelector('.card-summary');
+            if (!summary) return;
+            
+            if (summary.classList.contains('clamped')) {
+                summary.classList.remove('clamped');
+                btn.innerText = '收合內容 ▴';
+            } else {
+                summary.classList.add('clamped');
+                btn.innerText = '展開閱讀 ▾';
+            }
+        }
+
+        // 全局摘要一鍵全展開 / 全收合
+        let allSummariesExpanded = false;
+        function toggleAllSummaries() {
+            allSummariesExpanded = !allSummariesExpanded;
+            const summaries = document.querySelectorAll('.card-summary');
+            const btns = document.querySelectorAll('.expand-btn');
+            
+            summaries.forEach(s => {
+                if (allSummariesExpanded) {
+                    s.classList.remove('clamped');
+                } else {
+                    s.classList.add('clamped');
+                }
+            });
+            
+            btns.forEach(b => {
+                b.innerText = allSummariesExpanded ? '收合內容 ▴' : '展開閱讀 ▾';
+            });
+        }
+
+        // 單分類折疊 / 展開
+        function toggleSection(sectionId) {
+            const body = document.getElementById('body-' + sectionId);
+            const arrow = document.getElementById('arrow-' + sectionId);
+            if (body.classList.contains('collapsed')) {
+                body.classList.remove('collapsed');
+                arrow.classList.remove('collapsed');
+            } else {
+                body.classList.add('collapsed');
+                arrow.classList.add('collapsed');
+            }
+        }
+
+        // 全部分類展開 / 折疊
+        function toggleAllSections() {
+            const bodies = document.querySelectorAll('.section-body');
+            const arrows = document.querySelectorAll('.toggle-arrow');
+            
+            let allCollapsed = true;
+            for (let i = 0; i < bodies.length; i++) {
+                if (!bodies[i].classList.contains('collapsed')) {
+                    allCollapsed = false;
+                    break;
+                }
+            }
+
+            if (allCollapsed) {
+                bodies.forEach(b => b.classList.remove('collapsed'));
+                arrows.forEach(a => a.classList.remove('collapsed'));
+            } else {
+                bodies.forEach(b => b.classList.add('collapsed'));
+                arrows.forEach(a => a.classList.add('collapsed'));
+            }
+        }
+
+        // 分類標籤快速切換
+        function filterCategory(catName, btnElem) {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            btnElem.classList.add('active');
+            
+            const sections = document.querySelectorAll('.category-section');
+            
+            sections.forEach(sec => {
+                if (catName === 'all' || sec.getAttribute('data-category') === catName) {
+                    sec.style.display = 'block';
+                } else {
+                    sec.style.display = 'none';
+                }
+            });
+            
+            filterNews();
+        }
+        
+        // 平滑滾動至指定錨點
+        function scrollToElement(elemId) {
+            const el = document.getElementById(elemId);
+            if (el) {
+                el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function scrollToSection(code) {
+            const section = document.getElementById('section-' + code);
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                const body = document.getElementById('body-' + code);
+                const arrow = document.getElementById('arrow-' + code);
+                if (body && body.classList.contains('collapsed')) {
+                    body.classList.remove('collapsed');
+                    arrow.classList.remove('collapsed');
+                }
+            }
+        }
+
+        // 即時關鍵字檢索
+        function filterNews() {
+            const input = document.getElementById('searchInput').value.toLowerCase().trim();
+            const cards = document.querySelectorAll('.news-card');
+            const activeBtn = document.querySelector('.tab-btn.active');
+            const activeCategory = activeBtn ? (activeBtn.getAttribute('data-category') || 'all') : 'all';
+            
+            cards.forEach(card => {
+                const title = (card.getAttribute('data-title') || '').toLowerCase();
+                const topic = (card.getAttribute('data-topic') || '').toLowerCase();
+                const source = (card.getAttribute('data-source') || '').toLowerCase();
+                const summaryElem = card.querySelector('.card-summary');
+                const summaryText = summaryElem ? summaryElem.innerText.toLowerCase() : '';
+                const cat = card.getAttribute('data-category') || '';
+                
+                let matchesSearch = !input || title.includes(input) || topic.includes(input) || source.includes(input) || summaryText.includes(input);
+                let matchesCategory = (activeCategory === 'all' || cat === activeCategory);
+                
+                if (matchesSearch && matchesCategory) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+            
+            if (input !== '') {
+                document.querySelectorAll('.section-body').forEach(b => b.classList.remove('collapsed'));
+                document.querySelectorAll('.toggle-arrow').forEach(a => a.classList.remove('collapsed'));
+            }
+        }
+    </script>
+</body>
+</html>
